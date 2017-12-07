@@ -1,4 +1,4 @@
-Welcome to the PU-DB-Apps-With-EF wiki!
+Switch to [[BG Wiki| Начало]]
 ## Must have:
 * [Visual Studio 2017 Community](https://www.visualstudio.com/downloads/).
 * [Visual Studio Code](https://code.visualstudio.com/Download).
