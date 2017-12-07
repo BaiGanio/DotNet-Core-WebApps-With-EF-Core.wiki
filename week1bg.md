@@ -21,6 +21,6 @@
 
 ***
 
-## How Design Patterns can come handy. Strategy Design Pattern.
+## Strategy Design Pattern.
 
 ***
