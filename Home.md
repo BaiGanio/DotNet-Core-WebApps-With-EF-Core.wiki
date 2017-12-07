@@ -12,7 +12,7 @@
 ## Resources:
 
 * [[Course performance & goals|Course performance & goals]] - последно обновена: 26 Септември 2017.
-* **[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)**.
+* **[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG).**
 * **[[Week 1|week1]]**
 * **[[Week 2|week2bg]]**
 * **[[Week 3|week3bg]]**
