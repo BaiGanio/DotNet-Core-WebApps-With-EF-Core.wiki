@@ -9,7 +9,7 @@
 
 ***
 
-## Ресурси:
+## Resources:
 
 * [[Course performance & goals|Course performance & goals]] - последно обновена: 26 Септември 2017.
 * **[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)**
