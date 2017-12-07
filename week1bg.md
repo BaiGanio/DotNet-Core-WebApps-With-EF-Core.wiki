@@ -1,4 +1,5 @@
-[[Начало|Начало]]
+###[[Начало|Начало]]
+***
 
 ## All starts with a simple requirement.
 
