@@ -1,3 +1,5 @@
+[[Начало|Начало]]
+
 ## All starts with a simple requirement.
 
 <a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/master/repo-images/SimUDuck-initial.png">
