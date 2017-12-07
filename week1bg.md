@@ -14,4 +14,5 @@
 
 <a href="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/master/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/master/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png" border="0" alt="Click here." />
+
 ***
