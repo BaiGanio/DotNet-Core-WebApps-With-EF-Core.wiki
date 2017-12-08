@@ -3,6 +3,7 @@ Back to [[Home|Home]]
 ***
 
 ## All starts with a simple requirement.
+* Fire up your Visual Studio and create simple console application!
 
 <a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/master/repo-images/SimUDuck-initial.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/master/repo-images/SimUDuck-initial.png" />
