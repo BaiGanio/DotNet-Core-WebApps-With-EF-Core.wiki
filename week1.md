@@ -14,6 +14,8 @@ Back to [[Home|Home]]
 ***
 
 ## Mind maps.
+* Get on the stage your favorite mind map tool.
+* Create simple mind map for your application. Include requirements, simple data, futures and etc.
 
 <a href="https://raw.githubusercontent.com/BaiGanio/Useful-Things/master/Mind%20Maps/DB%20Apps%20MindMap%20v1.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/Useful-Things/master/Mind%20Maps/DB%20Apps%20MindMap%20v1.png" />
