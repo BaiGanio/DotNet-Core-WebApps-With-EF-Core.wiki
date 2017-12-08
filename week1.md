@@ -3,9 +3,9 @@ Back to [[Home|Home]]
 ***
 
 ## All starts with a simple requirement. And a Strategy Design Pattern for sure.
-* Fire up your Visual Studio and create simple console application!
-* Do your abstract class.
+* Fire up your favorite  VS IDE and create simple console app!
 * Implement your concrete classes.
+* Do your abstract class.
 
 <a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/master/repo-images/SimUDuck-initial.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/master/repo-images/SimUDuck-initial.png" />
