@@ -2,7 +2,7 @@ Back to [[Home|Home]]
 
 ***
 
-## All starts with a simple requirement.
+## All starts with a simple requirement. And a Strategy Design Pattern for sure.
 * Fire up your Visual Studio and create simple console application!
 * Do your abstract class.
 * Implement your concrete classes.
@@ -32,10 +32,5 @@ Back to [[Home|Home]]
 
 <a href="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/master/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/master/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png" />
-
-***
-
-## Strategy Design Pattern.
-* What are the benefits?
 
 ***
