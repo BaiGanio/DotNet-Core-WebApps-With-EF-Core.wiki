@@ -52,6 +52,6 @@
 * Consultations on courseworks.
 ***
 
-**BG TEAM:** 
+**(BG) TEAM:** 
 * [[Дейвид Младенов|https://github.com/deivid7007]]
 * [[BaiGanio|https://github.com/BaiGanio]]
