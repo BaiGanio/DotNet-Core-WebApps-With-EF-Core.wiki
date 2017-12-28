@@ -10,9 +10,9 @@
 ***
 
 ## Resources:
-
 * [[Course performance & goals|Course performance & goals]] 
 * **[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)**
+***
 * **[[Week 1|week1]]** - Basic OOP recall -> deal with few ducks. Showing Strategy Design Pattern.
 * **[[Week 2|week2bg]]** - Do some simple project architecture. EF Basics - Authentication Manager app.
 * **[[Week 3|week3bg]]** - Look at some boilerplates. What are this for...?
