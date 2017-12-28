@@ -13,9 +13,12 @@
 * **[Course performance & goals](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20DB%20Apps.pdf)**
 * **[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)**
 * **[Develop with HTML, CSS & jQuery](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/Develop-with-HTML-CSS-jQuery.pdf)**
+* **[Object Oriented Programming C# Succinctly](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf)**
 * **[Concurrency in C# Cookbook](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/Concurrency_in_C_Cookbook.pdf)**
 * **[VS2017 Succinctly](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/VS2017_Succinctly1.pdf)**
 * **[HTTP Succinctly](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/HTTP_Succinctly.pdf)**
+* **[ASP.NET Web API Succinctly](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/ASP.NET_Web_API_Succinctly.pdf)**
+* **[Professional ASPNET MVC 5](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/Professional-ASPNET-MVC-5-Galloway-Jon-Matson-David-Wilson-Brad-Allen-K-Scott.pdf)**
 ***
 **Week 1** resources -> **[[here|week1]]**!
 * Basic OOP recall -> deal with few ducks. 
