@@ -33,4 +33,12 @@ Back to [[Home|Home]]
 <a href="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/master/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/master/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png" />
 
+## Homework - Let's kick some @sses app.
+* What are those?
+* How can I get one?
+* Export your class diagrams.
+
+<a href="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/dp-common/Useful%20Things/Class%20diagrams/01.Kingdom-ClassDiagram.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/dp-common/Useful%20Things/Class%20diagrams/01.Kingdom-ClassDiagram.png" />
+
 ***
