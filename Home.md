@@ -15,6 +15,7 @@
 * **[Develop with HTML, CSS & jQuery](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/Develop-with-HTML-CSS-jQuery.pdf)**
 * **[Concurrency in C# Cookbook](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/Concurrency_in_C_Cookbook.pdf)**
 * **[VS2017 Succinctly](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/VS2017_Succinctly1.pdf)**
+* **[HTTP Succinctly](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/HTTP_Succinctly.pdf)**
 ***
 **Week 1** resources -> **[[here|week1]]**!
 * Basic OOP recall -> deal with few ducks. 
