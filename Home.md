@@ -54,4 +54,4 @@
 
 **BG TEAM:** 
 * [[Дейвид Младенов|https://github.com/deivid7007]]
-* [[Bai Ganio|https://github.com/BaiGanio]]
+* [[BaiGanio|https://github.com/BaiGanio]]
