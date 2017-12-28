@@ -14,7 +14,7 @@
 * [[Course performance & goals|Course performance & goals]] 
 * **[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)**
 * **[[Week 1|week1]]** - Stuck some ducks into tables. EF Basics.
-* **[[Week 2|week2bg]]**
+* **[[Week 2|week2bg]]** - Do some simple project architecture. Authentication Manager app.
 * **[[Week 3|week3bg]]**
 * **[[Week 4|week4bg]]**
 * **[[Week 5|week5bg]]**
