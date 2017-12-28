@@ -14,6 +14,7 @@
 * **[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)**
 ***
 **Week 1** resources -> 
+
 click **[[here|week1]]**.
 * Basic OOP recall -> deal with few ducks. 
 * Showing Strategy Design Pattern.
