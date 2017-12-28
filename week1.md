@@ -33,10 +33,15 @@ Back to [[Home|Home]]
 <a href="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/master/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/master/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png" />
 
-## Homework - Let's kick some @sses app.
-* What are those?
-* How can I get one?
-* Export your class diagrams.
+***
+
+## Homework - Let's do some fightings.
+* Make a Kingdom squad of characters?
+* Each character should have abilities like fighting & doing a laundry?
+* Each character should have a weapon skill.
+* Each weapon should have own behavior for usage and damage.
+* Character should have abilities to change his/her weapon runtime.
+* As a bonus you can implement and laundry behavior too.
 
 <a href="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/dp-common/Useful%20Things/Class%20diagrams/01.Kingdom-ClassDiagram.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/dp-common/Useful%20Things/Class%20diagrams/01.Kingdom-ClassDiagram.png" />
