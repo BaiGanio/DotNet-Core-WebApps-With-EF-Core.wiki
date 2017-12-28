@@ -22,13 +22,28 @@
 * Do some simple project architecture. 
 * EF Basics - Authentication Manager app.
 ***
-* **[[Week 3|week3bg]]** - Look at some boilerplates. What are this for...?
-* **[[Week 4|week4bg]]** - Do some project hosting -> Azure, AppHarbor....
-* **[[Week 5|week5bg]]** - Basics on Azure. How to navigate in?
-* **[[Week 6|week6bg]]** - Advanced querying and best practices.
-* **[[Week 7|week7bg]]** - Design Patterns & Architecture part I.
-* **[[Week 8|week8bg]]** - Design Patterns & Architecture part II.
-* **[[Week 9|week9bg]]** - Consultations on courseworks.
+**Week 3**
+* Look at some boilerplates. 
+* What are this for...?
+***
+**Week 4**
+* Do some project hosting -> Azure, AppHarbor....
+***
+**Week 5**
+* Basics on Azure. 
+* How to navigate in?
+***
+**Week 6**
+* Advanced querying and best practices.
+***
+**Week 7**
+* Design Patterns & Architecture part I.
+***
+**Week 8**
+* Design Patterns & Architecture part II.
+***
+**Week 9**
+* Consultations on courseworks.
 ***
 
 **BG TEAM:** 
