@@ -23,6 +23,7 @@
 **Week 1** resources -> **[[here|week 1]]**!
 * Basic OOP recall -> deal with few ducks. 
 * Showing Strategy Design Pattern.
+* `SimUDuck` app demo code -> click [here](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp).
 ***
 **Week 2** 
 * Do some simple project architecture. 
