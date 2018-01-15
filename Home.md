@@ -25,7 +25,7 @@
 * Basic OOP recall -> deal with few ducks. 
 * Showing Strategy Design Pattern.
 * `SimUDuck` console app demo code -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp)
-* resources -> click [[here!|week 1]]
+* help page -> click [[here!|week 1]]
 ***
 **Week 2** 
 * EF Basics - Db1st with local SQL Server instance.
@@ -36,7 +36,7 @@
 * Do some project hosting -> [`AppHarbor`](https://appharbor.com/) with free `Yacto SQL Server` provider.
 * `TechCorp` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)
 * `TechCorp` Yacto SQL Server [credentials!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)
-* resources -> click [[here!|week 3]]
+* help page -> click [[here!|week 3]]
 ***
 **Week 4**
 * Look at some boilerplates.
