@@ -23,7 +23,7 @@ Back to [[Home|Home]]
     <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/create-application-apphb.png" />
 </a>
 
-* We will benefit from the free add-ons provided by AppHarbor. We will need SQL Server support.
+* We will benefit from the free add-ons provided by AppHarbor. We will need SQL Server support. Click on one of the `add-on` link provided below your application.
 
 <a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/add-ons-apphb.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/add-ons-apphb.png" />
