@@ -32,7 +32,7 @@ Back to [[Home|Home]]
 ***
 
 ## Extract your SQL Server variables.
-* When you find yourself on the add-ons catalog page, scroll down till yoi find `Shared SQL Server` bar & click on it.
+* When you find yourself on the add-ons catalog page, scroll down till you find `Shared SQL Server` bar & click on it.
 
 <a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/yocto-bar-apphb.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/yocto-bar-apphb.png" />
