@@ -27,23 +27,22 @@
 * resources -> click [[here!|week 1]]
 ***
 **Week 2** 
-* Do some simple project architecture. 
-* EF Basics.
-* `AuthManager` console app demo code - > click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)
+* EF Basics - Db1st with local SQL Server instance.
 * `Geography` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-Geography-Database-SQL-Server.sql)
+* `AuthManager` console app demo code - > click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)
+***
+**Week 3**
+* Do some simple project architecture & look at some boilerplates. 
+* Do some project hosting -> `AppHarbor` with free `Yacto SQL Server` provider.
 * `TechCorp` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)
 * `TechCorp DB` credentials -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/tech-corp-db-credentials.txt)
 ***
-**Week 3**
-* Look at some boilerplates. 
-* What are this for...?
-***
 **Week 4**
-* Do some project hosting -> Azure, AppHarbor....
+* Look at some boilerplates.
+* Do some project hosting -> Basics on Azure. How to navigate in.
 ***
 **Week 5**
-* Basics on Azure. 
-* How to navigate in?
+* No data yet!
 ***
 **Week 6**
 * Advanced querying and best practices.
