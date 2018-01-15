@@ -7,8 +7,8 @@ Back to [[Home|Home]]
 * Implement your concrete classes.
 * Do your abstract class.
 
-<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/master/repo-images/SimUDuck-initial.png">
-    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/master/repo-images/SimUDuck-initial.png" />
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/master/useful-things/SimUDuck-initial.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/master/useful-things/SimUDuck-initial.png" />
 </a>
 
 ***
