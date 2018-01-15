@@ -29,7 +29,7 @@
 **Week 2** 
 * EF Basics - Db1st with local SQL Server instance.
 * `Geography` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-Geography-Database-SQL-Server.sql)
-* `AuthManager` console app demo code - > click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)
+* `Geography` console app demo code - > click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)
 ***
 **Week 3**
 * Do some simple project architecture & look at some boilerplates. 
