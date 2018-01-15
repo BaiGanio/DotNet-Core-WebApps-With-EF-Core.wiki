@@ -31,7 +31,7 @@
 * `Geography` console app demo code - > click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)
 ***
 **Week 3**
-* Do some project hosting -> [`AppHarbor`](https://appharbor.com/) with free `Yacto SQL Server` provider.
+* Do some project hosting -> [`AppHarbor`](https://appharbor.com/) with free `Yocto SQL Server` provider.
 * `TechCorp` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)
 * `TechCorp` Yocto SQL Server [credentials!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)
 * help page -> click [[here!|week 3]]
