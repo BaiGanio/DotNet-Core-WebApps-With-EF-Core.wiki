@@ -57,3 +57,5 @@ Back to [[Home|Home]]
 </a>
 
 ***
+
+* Do example for SQL Management studio login
