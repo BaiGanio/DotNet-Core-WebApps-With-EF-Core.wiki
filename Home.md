@@ -30,6 +30,7 @@
 * Do some simple project architecture. 
 * EF Basics.
 * `AuthManager` console app demo code - > click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)
+* `Geography` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-Geography-Database-SQL-Server.sql)
 * `TechCorp` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)
 * `TechCorp DB` credentials -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/tech-corp-db-credentials.txt)
 ***
