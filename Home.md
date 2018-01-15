@@ -21,10 +21,10 @@
 * **[Professional ASPNET MVC 5](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/Professional-ASPNET-MVC-5-Galloway-Jon-Matson-David-Wilson-Brad-Allen-K-Scott.pdf)**
 ***
 **Week 1** 
-* resources -> click [[here!|week 1]]
 * Basic OOP recall -> deal with few ducks. 
 * Showing Strategy Design Pattern.
 * `SimUDuck` console app demo code -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp)
+* resources -> click [[here!|week 1]]
 ***
 **Week 2** 
 * Do some simple project architecture. 
