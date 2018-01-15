@@ -36,6 +36,7 @@
 * Do some project hosting -> [`AppHarbor`](https://appharbor.com/) with free `Yacto SQL Server` provider.
 * `TechCorp` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)
 * `TechCorp DB` credentials -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/tech-corp-db-credentials.txt)
+* resources -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Configure%20AppHarbor%20and%20GitHub.pdf)
 ***
 **Week 4**
 * Look at some boilerplates.
