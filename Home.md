@@ -33,8 +33,7 @@
 ***
 **Week 3**
 * Do some simple project architecture & look at some boilerplates. 
-* Do some project hosting -> 
-<a href="https://appharbor.com/" target="_blank">`AppHarbor`</a> with free `Yacto SQL Server` provider.
+* Do some project hosting -> [`AppHarbor`](https://appharbor.com/){:target="_blank"} with free `Yacto SQL Server` provider.
 * `TechCorp` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)
 * `TechCorp DB` credentials -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/tech-corp-db-credentials.txt)
 ***
