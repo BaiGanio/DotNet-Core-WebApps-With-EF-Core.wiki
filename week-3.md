@@ -23,10 +23,19 @@ Back to [[Home|Home]]
     <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/create-application-apphb.png" />
 </a>
 
-* We will benefit from the free add-ons provided by AppHarbor. We will need SQL Server support. Click on one of the `add-on` link provided below your application.
+* We will benefit from the free add-ons provided by AppHarbor. We will need SQL Server support. Click on one of the `add-on` links provided below your application.
 
 <a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/add-ons-apphb.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/add-ons-apphb.png" />
+</a>
+
+***
+
+## Extract your SQL Server variables.
+* When you find yourself on the add-ons catalog page, scroll down till yoi find `Shared SQL Server` bar & click on it.
+
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/yocto-bar-apphb.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/yocto-bar-apphb.png" />
 </a>
 
 ***
