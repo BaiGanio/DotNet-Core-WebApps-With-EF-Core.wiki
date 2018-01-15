@@ -29,7 +29,7 @@
 * Do some simple project architecture. 
 * EF Basics - Authentication Manager app.
 * `AuthManager` console app demo code - > click [here]()
-* `TechCorp DB` credentials -> click [here](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/Week%202/useful-things.txt)
+* `TechCorp DB` credentials -> click [here](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/tech-corp-db-credentials.txt)
 ***
 **Week 3**
 * Look at some boilerplates. 
