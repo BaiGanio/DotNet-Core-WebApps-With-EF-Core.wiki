@@ -23,13 +23,13 @@
 **Week 1** resources -> **[[here|week 1]]**!
 * Basic OOP recall -> deal with few ducks. 
 * Showing Strategy Design Pattern.
-* `SimUDuck` app demo code -> click [here](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp).
+* `SimUDuck` app demo code -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp)
 ***
 **Week 2** 
 * Do some simple project architecture. 
 * EF Basics - Authentication Manager app.
-* `AuthManager` console app demo code - > click [here]()
-* `TechCorp DB` credentials -> click [here](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/tech-corp-db-credentials.txt)
+* `AuthManager` console app demo code - > click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)
+* `TechCorp DB` credentials -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/tech-corp-db-credentials.txt)
 ***
 **Week 3**
 * Look at some boilerplates. 
