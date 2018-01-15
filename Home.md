@@ -35,7 +35,7 @@
 **Week 3**
 * Do some project hosting -> [`AppHarbor`](https://appharbor.com/) with free `Yacto SQL Server` provider.
 * `TechCorp` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)
-* `TechCorp` Yacto SQL Server [credentials!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)
+* `TechCorp` Yocto SQL Server [credentials!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)
 * help page -> click [[here!|week 3]]
 ***
 **Week 4**
