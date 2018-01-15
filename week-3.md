@@ -38,4 +38,9 @@ Back to [[Home|Home]]
     <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/yocto-bar-apphb.png" />
 </a>
 
+* Next complicated step is to click the right `Install` button.
+
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/yacto-service-apphb.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/yacto-service-apphb.png" />
+</a>
 ***
