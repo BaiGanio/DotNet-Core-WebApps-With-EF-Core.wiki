@@ -14,7 +14,7 @@
 * **[Course performance & goals](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20DB%20Apps.pdf)**
 * **[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)**
 * **[Develop with HTML, CSS & jQuery](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/Develop-with-HTML-CSS-jQuery.pdf)**
-* **[Object Oriented Programming C# Succinctly](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf)**
+
 * **[Concurrency in C# Cookbook](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/Concurrency_in_C_Cookbook.pdf)**
 * **[VS2017 Succinctly](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/VS2017_Succinctly1.pdf)**
 * **[HTTP Succinctly](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/books/HTTP_Succinctly.pdf)**
@@ -26,6 +26,7 @@
 * Showing Strategy Design Pattern.
 * `SimUDuck` console app demo code -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp)
 * help page -> click [[here!|week 1]]
+* help book -> [`Object Oriented Programming C# Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf)
 ***
 **Week 2** 
 * EF Basics - Db1st with local SQL Server instance.
