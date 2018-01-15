@@ -3,6 +3,7 @@
 * **[Visual Studio Code](https://code.visualstudio.com/Download)**.
 * **[[Git|https://git-scm.com/downloads]]**.
 * **[[GitHub|https://github.com/]]** account. 
+* **[[AppHarbor|https://appharbor.com/]]** account. 
 * **[[Azure|https://azure.microsoft.com/en-us/free/]]** subscription.
 
 - All the software is free for download and usage!
