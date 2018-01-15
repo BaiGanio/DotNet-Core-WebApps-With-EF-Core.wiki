@@ -28,6 +28,7 @@
 **Week 2** 
 * Do some simple project architecture. 
 * EF Basics - Authentication Manager app.
+* `AuthManager` console app demo code - > click [here]()
 * `TechCorp DB` credentials -> click [here](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/Week%202/useful-things.txt)
 ***
 **Week 3**
