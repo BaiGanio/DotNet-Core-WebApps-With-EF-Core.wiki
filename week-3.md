@@ -43,4 +43,17 @@ Back to [[Home|Home]]
 <a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/yacto-service-apphb.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/yacto-service-apphb.png" />
 </a>
+
+* When installation is completed - search for your variables.
+
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/config-variables-apphb.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/config-variables-apphb.png" />
+</a>
+
+* Make sure you copied it all!
+
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/config-variables2-apphb.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/apphb/config-variables2-apphb.png" />
+</a>
+
 ***
