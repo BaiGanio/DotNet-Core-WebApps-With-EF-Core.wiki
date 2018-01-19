@@ -34,7 +34,7 @@
 * Do some project hosting -> [`AppHarbor`](https://appharbor.com/) with free `Yocto SQL Server` provider.
 * `TechCorp` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)
 * `TechCorp` Yocto SQL Server [credentials!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)
-* help page -> click [[here!|week 3]]
+* Configure `AppHarbor` -> click [[here!|week 3]]
 * help book -> [`Entity Framework Code First Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf)
 ***
 **Week 4**
