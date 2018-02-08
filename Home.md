@@ -18,7 +18,7 @@ Welcome to our `wiki`! Feel free to explore.
 * Current projects:
   - branch [`itgigs-webapp`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/itgigs-webapp)
 - [[pdf books|pdf books]]
-- [[sql scripts|sql scripts]]
+- [[sql scripts|sql scripts]] - still in progress!!! 
 ***
 **Week 1** 
 * Basic OOP recall -> deal with few ducks. 
