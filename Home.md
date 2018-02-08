@@ -15,7 +15,7 @@
 * **[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)**
 * **Current projects:**
   - branch [`itgigs-webapp`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/itgigs-webapp)
-- [[`pdf books`|pdf books]]
+- `[[pdf books|pdf books]]`
 ***
 **Week 1** 
 * Basic OOP recall -> deal with few ducks. 
