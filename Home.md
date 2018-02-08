@@ -6,7 +6,7 @@
 * **[[AppHarbor|https://appharbor.com/]]** account `(optional)`. 
 * **[[Azure|https://azure.microsoft.com/en-us/free/]]** subscription `(required)`.
 
-- All the software is free for download and usage!
+- All the software is free for download and usage & can be found of the website of the manufacturer!
 
 ***
 
