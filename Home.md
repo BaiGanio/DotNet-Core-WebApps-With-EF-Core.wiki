@@ -39,19 +39,28 @@
 ***
 **Week 4**
 * Look at some boilerplates.
+* Starting from scratch with empty project.
+* Do some bussines objects modeling.
 * Do some project hosting -> Basics on Azure. How to navigate in.
 ***
 **Week 5**
-* No data yet!
+* Make sure you know the workflow - `Agile` & `Scrum`.
+* `Kanban` boards. Why I should use them when I plan a project.
+* `EF Core` migrations, configurations, initial seeding & restrictions. Why should I care? 
 ***
 **Week 6**
-* Advanced querying and best practices.
+* What is this `micro services` architecture? How it fits?
+* Make some registration and login functionality.
+* Let's make our solution grown on projects. Simple architectural refinements.
 ***
 **Week 7**
-* Design Patterns & Architecture part I.
+* Why should I care for the UI.
+* Can we use Facebook and Google for authentication.
+* What is `project burn rate` and how i'm involve in it
+* still waiting......
 ***
 **Week 8**
-* Design Patterns & Architecture part II.
+* no data
 ***
 **Week 9**
 * Consultations on courseworks.
