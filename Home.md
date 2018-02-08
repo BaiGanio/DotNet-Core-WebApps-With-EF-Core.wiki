@@ -45,7 +45,7 @@
   * step 2: Get your [[db connection string|azure db connection string]] from Azure portal
   * step 3: Trick [[db firewall|azure db firewall]] restrictions
   * step 4: Configure [[deployment option|azure deploy from github]] and find app url
-  * step5: Speed up deployment time using [[publishing profile|azure publishing profile for vs]] for Visual Studio provided by Azure
+  * step 5: Speed up deployment time using [[publishing profile|azure publishing profile for vs]] for Visual Studio provided by Azure
   * Quick way to drop all your db tables with this -> [[query|sql scripts]]
 ***
 **Week 5**
