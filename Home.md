@@ -39,7 +39,7 @@
 * Starting from scratch with empty project.
 * Do some bussines objects modeling.
 * Do some project hosting -> Basics on Azure. How to navigate in.
-* * e
+  * e
 
 ***
 **Week 5**
