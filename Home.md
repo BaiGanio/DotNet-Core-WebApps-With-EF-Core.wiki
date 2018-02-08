@@ -31,7 +31,7 @@
 * Do some project hosting -> [`AppHarbor`](https://appharbor.com/) with free `Yocto SQL Server` provider.
 * `TechCorp` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)
 * `TechCorp` Yocto SQL Server [credentials!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)
-* Configure `AppHarbor` -> click [[here!|week 3]]
+* Configure `AppHarbor` -> click [[here!|create appharbor app with sql]]
 * help book -> [`Entity Framework Code First Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf)
 ***
 **Week 4**
@@ -40,11 +40,11 @@
 * Do some bussines objects modeling.
 * Do some project hosting -> Basics on Azure. How to navigate in.
   * [[Create web app + SQL on Azure|create azure web app with sql]].
-  * Get your [[db connection string|db connection string]] from Azure portal
-  * Trick [[db firewall|db firewall]] restrictions
-  * Configure [[deployment option|deploy from github]] and find app url
-  * Speed up deployment time using [[publishing profile|publishing profile for vs]] for Visual Studio provided by Azure
-  * Quick way to drop all your dev db tables with this -> [[query|drop all tables]]
+  * Get your [[db connection string|azure db connection string]] from Azure portal
+  * Trick [[db firewall|azure db firewall]] restrictions
+  * Configure [[deployment option|azure deploy from github]] and find app url
+  * Speed up deployment time using [[publishing profile|azure publishing profile for vs]] for Visual Studio provided by Azure
+  * Quick way to drop all your dev db tables with this -> [[query|sql scripts]]
 ***
 **Week 5**
 * Make sure you know the workflow - `Agile` & `Scrum`.
