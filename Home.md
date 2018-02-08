@@ -1,4 +1,4 @@
-Welcome to PU DB Apps with EF wiki! Feel free to explore.
+Welcome to our `wiki`! Feel free to explore.
 ***
 ### What do I need?:
 * **[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)** `(required)`.
