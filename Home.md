@@ -38,7 +38,8 @@
 * Look at some boilerplates.
 * Starting from scratch with empty project.
 * Do some bussines objects modeling.
-* Do some project hosting -> Basics on Azure. How to navigate in.
+* Do some project hosting -> Basics on Azure. How to navigate in.* e
+
 ***
 **Week 5**
 * Make sure you know the workflow - `Agile` & `Scrum`.
