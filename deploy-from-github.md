@@ -9,8 +9,8 @@ Back to [[Home|Home]]
   - b) you might be prompt to enter your `GitHub` credentials
   - c) choose application you wish to publish
   - d) in our case the branch is `Master`
-<a href="https://raw.githubusercontent.com/BaiGanio/ITGigs/master/web-app-on-azure/azure-deploy-fom-github.png">
-    <img src="https://raw.githubusercontent.com/BaiGanio/ITGigs/master/web-app-on-azure/azure-deploy-fom-github.png" />
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/web-app-on-azure/azure-deploy-fom-github.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/web-app-on-azure/azure-deploy-fom-github.png" />
 </a>
 
 ***
