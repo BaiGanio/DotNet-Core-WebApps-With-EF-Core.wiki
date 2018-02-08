@@ -6,8 +6,8 @@ Back to [[Home|Home]]
 * Step 2: Make sure you hit the `Overview`
 * Step 3: Find and click `Set server firewall` option
 
-<a href="https://raw.githubusercontent.com/BaiGanio/ITGigs/master/web-app-on-azure/azure-db-firewall.png">
-    <img src="https://raw.githubusercontent.com/BaiGanio/ITGigs/master/web-app-on-azure/azure-db-firewall.png" />
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/web-app-on-azure/azure-db-firewall.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/web-app-on-azure/azure-db-firewall.png" />
 </a>
 
 ***
@@ -15,8 +15,8 @@ Back to [[Home|Home]]
 
 ## Once you've transferred to this window.
 
-<a href="https://raw.githubusercontent.com/BaiGanio/ITGigs/master/web-app-on-azure/azure-db-firewall0.png">
-    <img src="https://raw.githubusercontent.com/BaiGanio/ITGigs/master/web-app-on-azure/azure-db-firewall0.png" />
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/web-app-on-azure/azure-db-firewall0.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/web-app-on-azure/azure-db-firewall0.png" />
 </a>
 
 ***
