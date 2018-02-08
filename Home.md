@@ -16,6 +16,7 @@
 * Current projects:
   - branch [`itgigs-webapp`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/itgigs-webapp)
 - [[pdf books|pdf books]]
+- [[sql scripts|sql scripts]]
 ***
 **Week 1** 
 * Basic OOP recall -> deal with few ducks. 
