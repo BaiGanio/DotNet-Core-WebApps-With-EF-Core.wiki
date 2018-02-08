@@ -76,4 +76,4 @@ Welcome to our `wiki`! Feel free to explore.
 
 **(BG) TEAM:** 
 * [[Дейвид Младенов|https://github.com/deivid7007]]
-* [[BaiGanio|https://github.com/BaiGanio]]
+* [[Любен Киков|https://github.com/BaiGanio]]
