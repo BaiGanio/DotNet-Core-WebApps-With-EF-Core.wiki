@@ -39,8 +39,12 @@
 * Starting from scratch with empty project.
 * Do some bussines objects modeling.
 * Do some project hosting -> Basics on Azure. How to navigate in.
-  * e
-
+  * [[Create web app + SQL on Azure|create azure web app with sql]].
+  * Get your [[db connection string|db connection string]] from Azure portal
+  * Trick [[db firewall|db firewall]] restrictions
+  * Configure [[deployment option|deploy from github]] and find app url
+  * Speed up deployment time using [[publishing profile|publishing profile for vs]] for Visual Studio provided by Azure
+  * Quick way to drop all your dev db tables with this -> [[query|drop all tables]]
 ***
 **Week 5**
 * Make sure you know the workflow - `Agile` & `Scrum`.
