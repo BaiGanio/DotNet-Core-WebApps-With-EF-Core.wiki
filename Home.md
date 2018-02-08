@@ -40,13 +40,13 @@
 * Look at some boilerplates.
 * Starting from scratch with empty project.
 * Do some bussines objects modeling.
-* Do some project hosting -> Basics on Azure. How to navigate in.
-  * [[Create web app + SQL on Azure|create azure web app with sql]].
-  * Get your [[db connection string|azure db connection string]] from Azure portal
-  * Trick [[db firewall|azure db firewall]] restrictions
-  * Configure [[deployment option|azure deploy from github]] and find app url
-  * Speed up deployment time using [[publishing profile|azure publishing profile for vs]] for Visual Studio provided by Azure
-  * Quick way to drop all your dev db tables with this -> [[query|sql scripts]]
+* Do some project hosting. Basics on Azure. How to navigate in.
+  * step 1: [[Create web app + SQL on Azure|create azure web app with sql]].
+  * step 2: Get your [[db connection string|azure db connection string]] from Azure portal
+  * step 3: Trick [[db firewall|azure db firewall]] restrictions
+  * step 4: Configure [[deployment option|azure deploy from github]] and find app url
+  * step5: Speed up deployment time using [[publishing profile|azure publishing profile for vs]] for Visual Studio provided by Azure
+  * Quick way to drop all your db tables with this -> [[query|sql scripts]]
 ***
 **Week 5**
 * Make sure you know the workflow - `Agile` & `Scrum`.
