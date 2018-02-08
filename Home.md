@@ -1,10 +1,10 @@
 ## Must have:
-* **[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)**.
-* **[Visual Studio Code](https://code.visualstudio.com/Download)**.
-* **[[Git|https://git-scm.com/downloads]]**.
-* **[[GitHub|https://github.com/]]** account. 
-* **[[AppHarbor|https://appharbor.com/]]** account. 
-* **[[Azure|https://azure.microsoft.com/en-us/free/]]** subscription.
+* **[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)** `(required)`.
+* **[Visual Studio Code](https://code.visualstudio.com/Download)** `(optional)`.
+* **[[Git|https://git-scm.com/downloads]]** `(required)`.
+* **[[GitHub|https://github.com/]]** account `(required)`. 
+* **[[AppHarbor|https://appharbor.com/]]** account `(optional)`. 
+* **[[Azure|https://azure.microsoft.com/en-us/free/]]** subscription `(required)`.
 
 - All the software is free for download and usage!
 
