@@ -63,7 +63,7 @@ Welcome to our `wiki`! Feel free to explore.
 ***
 **Week 7**
 * Why should I care for the UI.
-* What is `project burn rate` and how i'm involve in it
+* What is `project burn rate` and how I'm involve in it
 * Do some basic authorization management
     - basic on `sessions`
 * Do some basic services: notification, log & etc.
