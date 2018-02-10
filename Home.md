@@ -63,12 +63,14 @@ Welcome to our `wiki`! Feel free to explore.
 ***
 **Week 7**
 * Why should I care for the UI.
-* Can we use Facebook and Google for authentication.
 * What is `project burn rate` and how i'm involve in it
-* still waiting......
+* Do some basic authorization management
+* Do some basic services: notification, log & etc.
 ***
 **Week 8**
-* no data
+* Can we use Facebook and Google for authentication.
+* Scale your app with integrating `share` & `like` buttons
+* ...
 ***
 **Week 9**
 * Consultations on courseworks.
