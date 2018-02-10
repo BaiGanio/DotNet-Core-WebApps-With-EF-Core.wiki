@@ -65,7 +65,9 @@ Welcome to our `wiki`! Feel free to explore.
 * Why should I care for the UI.
 * What is `project burn rate` and how i'm involve in it
 * Do some basic authorization management
+    - basic on `sessions`
 * Do some basic services: notification, log & etc.
+    - implement simple email sending functionality 
 ***
 **Week 8**
 * Can we use Facebook and Google for authentication.
