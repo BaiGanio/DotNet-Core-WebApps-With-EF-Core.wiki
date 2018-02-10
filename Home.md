@@ -62,7 +62,6 @@ Welcome to our `wiki`! Feel free to explore.
 * Let's make our solution grown on projects. Simple architectural refinements.
 ***
 **Week 7**
-* Why should I care for the UI.
 * What is `project burn rate` and how I'm involve in it
 * Do some basic authorization management
     - basic on `sessions`
@@ -70,6 +69,7 @@ Welcome to our `wiki`! Feel free to explore.
     - implement simple email sending functionality 
 ***
 **Week 8**
+* Why should I care for the UI.
 * Can we use Facebook and Google for authentication.
 * Scale your app with integrating `share` & `like` buttons
 * ...
