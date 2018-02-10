@@ -67,6 +67,8 @@ Welcome to our `wiki`! Feel free to explore.
     - basic on `sessions`
 * Do some basic services: notification, log & etc.
     - implement simple email sending functionality 
+    - https://myaccount.google.com/u/0/lesssecureapps?pageId=none
+    - google.com/blocked
 ***
 **Week 8**
 * Why should I care for the UI.
