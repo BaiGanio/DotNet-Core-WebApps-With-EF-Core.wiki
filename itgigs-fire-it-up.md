@@ -2,7 +2,7 @@ Back to [[Home|Home]]
 ***
 
 * Step 1: Switch to your prefered local machine working directory
-  - - PowerShell command: `cd d://my-cool-projects`
+  - PowerShell command: `cd d://my-cool-projects`
 * Step 2: Clone the repo
   - PowerShell command: `git clone https://github.com/BaiGanio/PU-DB-Apps-with-EF.git`
 * Step 3: Switch to repo folder
