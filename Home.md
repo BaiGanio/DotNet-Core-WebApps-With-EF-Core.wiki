@@ -17,7 +17,7 @@ Welcome to our `wiki`! Feel free to explore.
 * **[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)**
 * Current projects:
   - branch [`itgigs-webapp`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/itgigs-webapp)
-  - help page: [`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)
+  - help page: [`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps) as your own
 - [[pdf books|pdf books]]
 - [[sql scripts|sql scripts]] - still in progress!!! 
 ***
