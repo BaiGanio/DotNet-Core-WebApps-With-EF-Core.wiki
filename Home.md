@@ -16,29 +16,29 @@ Welcome to our `wiki`! Feel free to explore.
 * **_[Course performance & goals](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20DB%20Apps.pdf)_**
 * **_[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)_**
 * Current projects:
-  - branches: [`itgigs-webapp`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/itgigs-webapp)
+  - branches: _[`itgigs-webapp`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/itgigs-webapp)_
   - help pages: _[`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)_
-- [[pdf books|pdf books]]
-- [[sql scripts|sql scripts]] - still in progress!!! 
+- _[[pdf books|pdf books]]_
+- _[[sql scripts|sql scripts]]_ - still in progress!!! 
 ***
 **Week 1** 
 * Basic OOP recall -> deal with few ducks. 
 * Showing Strategy Design Pattern.
-* `SimUDuck` console app demo code -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp)
-* help page -> click [[here!|week 1 in class]]
-* help books -> [`Object Oriented Programming C# Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf) | [`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)
+* `SimUDuck` console app demo code -> click _[here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp)_
+* help page -> click _[[here!|week 1 in class]]_
+* help books -> _[`Object Oriented Programming C# Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf)_ | _[`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)_
 ***
 **Week 2** 
 * EF Basics - Db1st with local SQL Server instance.
-* `Geography` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-Geography-Database-SQL-Server.sql)
-* `Geography` console app demo code - > click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)
+* `Geography` create database sql script -> click _[here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-Geography-Database-SQL-Server.sql)_
+* `Geography` console app demo code - > click _[here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)_
 ***
 **Week 3**
-* Do some project hosting -> [`AppHarbor`](https://appharbor.com/) with free `Yocto SQL Server` provider.
-* `TechCorp` create database sql script -> click [here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)
-* `TechCorp` Yocto SQL Server [credentials!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)
-* Configure `AppHarbor` -> click [[here!|create appharbor app with sql]]
-* help book -> [`Entity Framework Code First Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf)
+* Do some project hosting -> _[`AppHarbor`](https://appharbor.com/)_ with free `Yocto SQL Server` provider.
+* `TechCorp` create database sql script -> click _[here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)_
+* `TechCorp` Yocto SQL Server _[credentials!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)_
+* Configure `AppHarbor` -> click _[[here!|create appharbor app with sql]]_
+* help book -> _[`Entity Framework Code First Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf)_
 ***
 **Week 4**
 * Look at some boilerplates.
