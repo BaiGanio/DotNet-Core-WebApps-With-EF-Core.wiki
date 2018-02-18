@@ -45,12 +45,12 @@ Welcome to our `wiki`! Feel free to explore.
 * Starting from scratch with empty project.
 * Do some bussines objects modeling.
 * Do some project hosting. Basics on Azure. How to navigate in.
-  * step 1: [[Create web app + SQL on Azure|create azure web app with sql]].
-  * step 2: Get your [[db connection string|azure db connection string]] from Azure portal
-  * step 3: Trick [[db firewall|azure db firewall]] restrictions
-  * step 4: Configure [[deployment option|azure deploy from github]] and find app url
-  * step 5: Speed up deployment time using [[publishing profile|azure publishing profile for vs]]
-  * Quick way to drop all your db tables with this -> [[query|sql scripts]]
+  * step 1: _[[Create web app + SQL on Azure|create azure web app with sql]]_.
+  * step 2: Get your _[[db connection string|azure db connection string]]_ from Azure portal
+  * step 3: Trick _[[db firewall|azure db firewall]]_ restrictions
+  * step 4: Configure _[[deployment option|azure deploy from github]]_ and find app url
+  * step 5: Speed up deployment time using _[[publishing profile|azure publishing profile for vs]]_
+  * Quick way to drop all your db tables with this -> _[[query|sql scripts]]_
 ***
 **Week 5**
 * Make sure you know the workflow - `Agile` & `Scrum`.
