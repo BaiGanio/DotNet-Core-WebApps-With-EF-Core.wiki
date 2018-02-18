@@ -1,23 +1,23 @@
 Welcome to our `wiki`! Feel free to explore.
 ***
 ### What do I need?:
-* **[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)** `(required)`.
-* **[Visual Studio Code](https://code.visualstudio.com/Download)** `(optional)`.
-* **[[Git|https://git-scm.com/downloads]]** `(required)`.
-* **[[GitHub|https://github.com/]]** account `(required)`. 
-* **[[AppHarbor|https://appharbor.com/]]** account `(optional)`. 
-* **[[Azure|https://azure.microsoft.com/en-us/free/]]** subscription `(required)`.
+* **_[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)_** `(required)`.
+* **_[Visual Studio Code](https://code.visualstudio.com/Download)_** `(optional)`.
+* **_[[Git|https://git-scm.com/downloads]]_** `(required)`.
+* **_[[GitHub|https://github.com/]]_** account `(required)`. 
+* **_[[AppHarbor|https://appharbor.com/]]_** account `(optional)`. 
+* **_[[Azure|https://azure.microsoft.com/en-us/free/]]_** subscription `(required)`.
 
 - All the software is free for download and usage & can be found on the website of the manufacturer!
 
 ***
 
 ### Useful things:
-* **[Course performance & goals](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20DB%20Apps.pdf)**
-* **[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)**
+* **_[Course performance & goals](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20DB%20Apps.pdf)_**
+* **_[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG)_**
 * Current projects:
   - branches: [`itgigs-webapp`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/itgigs-webapp)
-  - help pages: [`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)
+  - help pages: _[`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)_
 - [[pdf books|pdf books]]
 - [[sql scripts|sql scripts]] - still in progress!!! 
 ***
