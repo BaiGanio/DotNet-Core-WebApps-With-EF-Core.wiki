@@ -1,8 +1,9 @@
 ### _Helpful links_
 ***
 
+_Helpful links_
 <details>
-<summary>**Heading**</summary>
+<summary>Heading</summary>
 <ul>
 <li> markdown list 1</li>
 <ul>
