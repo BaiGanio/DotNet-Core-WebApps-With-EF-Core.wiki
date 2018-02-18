@@ -2,7 +2,7 @@
 ***
 
 <details>
-<summary>Heading</summary>
+<summary>_**Heading**_</summary>
 <ul>
 <li> markdown list 1</li>
 <ul>
