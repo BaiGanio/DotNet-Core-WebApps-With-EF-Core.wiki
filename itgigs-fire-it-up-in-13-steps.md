@@ -15,7 +15,7 @@ Back to [[Home|Home]]
 * Step 7: Be sure `Migrations` folder in ITGigs.DB class library project is deleted
 * Step 8: Make sure you enter your own `db credentials` in ITGigs.DB.Helpers.DbConnections.cs
   - You can choose each for AppHarbor or Azure db credentials
-  - Make sure you update ITGigs.DB.AppDbContext.cs constructor with the desired db connection
+  - Update ITGigs.DB.AppDbContext.cs constructor with the desired db connection
 * Step 9: Be sure you can access the db with your local SQL Management Studio
 * Step 10: If you have any old tables in your db
   - Use some help from -> [here](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/sql-scripts)! 
