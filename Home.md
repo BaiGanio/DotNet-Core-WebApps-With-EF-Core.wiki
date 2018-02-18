@@ -64,20 +64,21 @@ Welcome to our `wiki`! Feel free to explore.
 ***
 **Week 7**
 * What is `project burn rate` and how I'm involve in it
-* Do some basic authorization management
-    - basic on `sessions`
 * Do some basic services: notification, log & etc.
-    - implement simple email sending functionality 
+    - implement simple email sending functionality - confirmation link after registration
+    - implement simple log functionality - catch & display errors
     - https://myaccount.google.com/u/0/lesssecureapps?pageId=none
     - google.com/blocked
 ***
 **Week 8**
-* Why should I care for the UI.
-* Can we use Facebook and Google for authentication.
+* Do some basic authorization management
+    - basic on `sessions`
 * Scale your app with integrating `share` & `like` buttons
 * ...
 ***
 **Week 9**
+* Why should I care for the UI.
+  - advance UEX with some JS libraries
 * Consultations on courseworks.
 ***
 
