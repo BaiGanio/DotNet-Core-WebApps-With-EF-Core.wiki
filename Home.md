@@ -11,13 +11,15 @@ _Welcome to our `wiki`! Feel free to explore._
 * _`Geography` console app demo code - > click [`here!`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)_
 ***
 `Week 3`
-* _Do some project hosting -> [`AppHarbor`](https://appharbor.com/) with free `Yocto SQL Server` provider._
+* _Look at some boilerplates. part1_
+* _Do some basic objects modeling._
+* _Do some project hosting -> Web App on [`AppHarbor`](https://appharbor.com/) with free `SQL Server` provider._
 ***
-**Week 4**
-* Look at some boilerplates.
-* Starting from scratch with empty project.
-* Do some bussines objects modeling.
-* Do some project hosting. Basics on Azure. How to navigate in.
+_Week 4_
+* _Look at some boilerplates. part2_
+* _Starting from scratch with empty project._
+* _Do some business objects modeling._
+* _Do some project hosting-> Web App on [`Azure`](https://azure.microsoft.com/en-us/?v=18.07a) with free `SQL` database._
 ***
 **Week 5**
 * Make sure you know the workflow - `Agile` & `Scrum`.
@@ -29,13 +31,11 @@ _Welcome to our `wiki`! Feel free to explore._
 * Make some registration and login functionality.
 * Let's make our solution grown on projects. Simple architectural refinements.
 ***
-**Week 7**
-* What is `project burn rate` and how I'm involve in it
-* Do some basic services: notification, log & etc.
+`Week 7`
+* _What is `project burn rate` and how I'm involve in it!_
+* _Do some basic services: notification, log & etc.:_
     - implement simple email sending functionality - confirmation link after registration
     - implement simple log functionality - catch & display errors
-    - https://myaccount.google.com/u/0/lesssecureapps?pageId=none
-    - google.com/blocked
 ***
 **Week 8**
 * Do some basic authorization management
