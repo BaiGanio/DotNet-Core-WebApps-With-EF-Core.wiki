@@ -10,13 +10,13 @@ _Welcome to our `wiki`! Feel free to explore._
 * EF Basics - Db1st with local SQL Server instance.
 * `Geography` console app demo code - > click [`here!`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)
 ***
-`Week 3`
+_`Week 3`_
 * Look at some boilerplates. `part 1`
 * Do some basic objects modeling.
 * Do some project hosting -> Web App on [`AppHarbor`](https://appharbor.com/) with free `SQL Server` provider.
 * EF Basics - Code1st with external SQL Server instance. `part 1`
 ***
-_Week 4_
+_`Week 4`_
 * Look at some boilerplates. `part 2`
 * Starting from scratch with empty project.
 * Do some business objects modeling.
