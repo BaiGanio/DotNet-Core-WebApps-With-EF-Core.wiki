@@ -1,7 +1,7 @@
 _Welcome to our `wiki`! Feel free to explore._
 ***
 
-`Week 1`
+_`Week 1`_
 * Basic OOP recall -> deal with few ducks.
 * Showing Strategy Design Pattern.
 * `SimUDuck` console app demo code -> click [`here!`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp)
@@ -33,7 +33,7 @@ _`Week 4`_
 * Make some registration and login functionality.
 * Let's make our solution grown on projects. Simple architectural refinements.
 ***
-`Week 7`
+_`Week 7`_
 * What is `project burn rate` and how I'm involve in it!
 * Showing Singleton Design Pattern.
 * Do some basic services: notification, log & etc.:
