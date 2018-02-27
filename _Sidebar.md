@@ -32,8 +32,7 @@ _Craftsman menu_<br/>
   - _Configure AppHarbor_
     - _[[wiki|create appharbor app with sql]] help page_
     - _Setting up AppHarbor - [video](https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9) `(bg)`_
-    - _Setting up External SQL db - [video](https://www.youtube.com/watch?v=HUT98Q6G7gk&index=10&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG) `(bg)`_    
-
+    - _Setting up External SQL db - [video](https://www.youtube.com/watch?v=HUT98Q6G7gk&index=10&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG) `(bg)`_ 
   - _help books_ 
     - _[`Entity Framework Code First Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf)_
 - _week 4_
