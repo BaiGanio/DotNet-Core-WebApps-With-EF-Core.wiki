@@ -1,5 +1,4 @@
 `required tools`
-- _What do I need?_ 
   - _[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)_ `(required)`
   - _[Visual Studio Code](https://code.visualstudio.com/Download)_ `(optional)`
   - _[[Git|https://git-scm.com/downloads]]_ `(required)`
