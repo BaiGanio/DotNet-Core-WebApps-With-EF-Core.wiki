@@ -15,7 +15,7 @@
   </details>
 
  <details>
-  <summary>_Helpful links_</summary>
+  <summary>Helpful links</summary>
     <ul>
       <li> markdown list 1</li>
         <ul>
