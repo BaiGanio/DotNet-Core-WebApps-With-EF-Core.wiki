@@ -39,8 +39,9 @@ _Craftsman menu_<br/>
   - _Configure Azure [[deployments option|azure deploy from github]] & find app url_ 
   - _Speed up deployment time using Azure [[publishing profile|azure publishing profile for vs]] for VS_
 - _week 7_
-  - _[`gmail` allow less secure apps](https://myaccount.google.com/u/0/lesssecureapps?pageId=none)_ 
-  - _google.com/blocked_
+  - `gmail`
+    - _[allow less secure apps](https://myaccount.google.com/u/0/lesssecureapps?pageId=none)_ 
+    - _google.com/blocked_
 ***
 `others`
 - _items:_
