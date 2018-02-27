@@ -38,6 +38,8 @@ _Craftsman menu_<br/>
   - _Trick Azure [[db firewall|azure db firewall]] restrictions_
   - _Configure Azure [[deployments option|azure deploy from github]] & find app url_ 
   - _Speed up deployment time using Azure [[publishing profile|azure publishing profile for vs]] for VS_
+- _week 7_
+  - _[`gmail` allow less secure apps](https://myaccount.google.com/u/0/lesssecureapps?pageId=none)_ 
 ***
 `others`
 - _items:_
