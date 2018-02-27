@@ -26,6 +26,12 @@ _Craftsman menu_<br/>
     - _[`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)_ 
 - _week 2_
   - _[`Geography` create db sql script](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-Geography-Database-SQL-Server.sql)_
+- _week 3_
+  - _[`TechCorp` create db sql script](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)_
+  - _[`TechCorp` SQL Server credentials](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)_
+  - _[[Configure `AppHarbor`|create appharbor app with sql]]__
+  - _help books_ 
+    - _[`Entity Framework Code First Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf)_
 ***
 `others`
 - _items:_
