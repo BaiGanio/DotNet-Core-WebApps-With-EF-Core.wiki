@@ -26,6 +26,7 @@ _Craftsman menu_<br/>
       <li>[[help page|week 1 in class]]</li>
       <li>help books</li>
         <ul>
+<li><a>ba4o</a></li>
           <li>[OOP C# Succinctly](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf)</li>
           <li>[`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)</li>
         </ul>
