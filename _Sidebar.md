@@ -22,8 +22,8 @@ _Craftsman menu_<br/>
 - _week 1_
   - _[[help page|week 1 in class]]_
   - _help books_ 
-    - _[`Object Oriented Programming C# Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf)_
-    - _[`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)__ 
+    - _[`OOP C# Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf)_
+    - _[`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)_ 
 ***
 `others`
 - _items:_
