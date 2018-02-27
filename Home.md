@@ -11,12 +11,12 @@ _Welcome to our `wiki`! Feel free to explore._
 * _`Geography` console app demo code - > click [`here!`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)_
 ***
 `Week 3`
-* _Look at some boilerplates. part1_
+* _Look at some boilerplates. `part 1`_
 * _Do some basic objects modeling._
 * _Do some project hosting -> Web App on [`AppHarbor`](https://appharbor.com/) with free `SQL Server` provider._
 ***
 _Week 4_
-* _Look at some boilerplates. part2_
+* _Look at some boilerplates. `part 2`_
 * _Starting from scratch with empty project._
 * _Do some business objects modeling._
 * _Do some project hosting-> Web App on [`Azure`](https://azure.microsoft.com/en-us/?v=18.07a) with free `SQL` database._
