@@ -3,9 +3,9 @@
   - _[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)_ `(required)`
   - _[Visual Studio Code](https://code.visualstudio.com/Download)_ `(optional)`
   - _[[Git|https://git-scm.com/downloads]]_ `(required)`
-  - _[[GitHub|https://github.com/]]_ account `(required)` 
-  - _[[AppHarbor|https://appharbor.com/]]_ account `(optional)` 
-  - _[[Azure|https://azure.microsoft.com/en-us/free/]]_ subscription `(required)`
+  - _[[GitHub|https://github.com/]]_ `(required)` 
+  - _[[AppHarbor|https://appharbor.com/]]_ `(optional)` 
+  - _[[Azure|https://azure.microsoft.com/en-us/free/]]_ `(optional)`
 - _Application related_
     - _[[fire up the project|fire up the project]]_
     - _[[build app for production|build app for production]]_
