@@ -33,11 +33,11 @@ _Craftsman menu_<br/>
   - _help books_ 
     - _[`Entity Framework Code First Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf)_
 - _week 3_
-  - _[[Create web app + SQL on Azure|create azure web app with sql]]_
-  - _Get your [[Azure db connection string|azure db connection string]]_
-  - _Trick [[db firewall|azure db firewall]]  restrictions_
-  - _Configure [[deployments option|azure deploy from github]]  & find app url_ 
-  - _Speed up deployment time using [[publishing profile|azure publishing profile for vs]]_
+  - _[[Create web app + SQL|create azure web app with sql]] on Azure_
+  - _Get your Azure [[db connection string|azure db connection string]]_
+  - _Trick Azure [[db firewall|azure db firewall]] restrictions_
+  - _Configure Azure [[deployments option|azure deploy from github]] & find app url_ 
+  - _Speed up deployment time using Azure [[publishing profile|azure publishing profile for vs]] for VS_
 ***
 `others`
 - _items:_
