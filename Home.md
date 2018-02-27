@@ -14,12 +14,14 @@ _Welcome to our `wiki`! Feel free to explore._
 * _Look at some boilerplates. `part 1`_
 * _Do some basic objects modeling._
 * _Do some project hosting -> Web App on [`AppHarbor`](https://appharbor.com/) with free `SQL Server` provider._
+* _EF Basics - Code1st with external SQL Server instance. `part 1`_
 ***
 _Week 4_
 * _Look at some boilerplates. `part 2`_
 * _Starting from scratch with empty project._
 * _Do some business objects modeling._
 * _Do some project hosting-> Web App on [`Azure`](https://azure.microsoft.com/en-us/?v=18.07a) with free `SQL` database._
+* _EF Basics - Code1st with external SQL Server instance. `part 2`_
 ***
 **Week 5**
 * Make sure you know the workflow - `Agile` & `Scrum`.
