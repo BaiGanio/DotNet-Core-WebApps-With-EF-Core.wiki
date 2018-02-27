@@ -32,7 +32,7 @@ _Craftsman menu_<br/>
   - _[[Configure AppHarbor|create appharbor app with sql]]_
   - _help books_ 
     - _[`Entity Framework Code First Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf)_
-- _week 3_
+- _week 4_
   - _[[Create web app + SQL|create azure web app with sql]] on Azure_
   - _Get your Azure [[db connection string|azure db connection string]]_
   - _Trick Azure [[db firewall|azure db firewall]] restrictions_
