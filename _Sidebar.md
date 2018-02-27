@@ -30,6 +30,7 @@ _Craftsman menu_<br/>
   - _[`TechCorp` create db sql script](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)_
   - _[`TechCorp` SQL Server credentials](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)_
   - _[[Configure AppHarbor|create appharbor app with sql]]_
+    - _[video](https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9&t=0s) `(bg)`_
   - _help books_ 
     - _[`Entity Framework Code First Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf)_
 - _week 4_
