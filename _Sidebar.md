@@ -19,23 +19,19 @@ _Craftsman menu_<br/>
   - _[`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)_
 ***
 `comes in handy`
+
 <details>
   <summary>week 1</summary>
     <ul>
       <li>[[help page|week 1 in class]]</li>
+      <li>help books</li>
         <ul>
-          <li> nested list 1</li>
-          <li> nested list 2</li>
+          <li>[OOP C# Succinctly](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf)</li>
+          <li>[`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)</li>
         </ul>
-      <li> list 2</li>
   </ul>
-[[help page|week 1 in class]]
 </details>
-- __
-  - __
-  - _help books_ 
-    - _[`OOP C# Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf)_
-    - _[`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)_ 
+
 - _week 2_
   - _[`Geography` create db sql script](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-Geography-Database-SQL-Server.sql)_
 - _week 3_
