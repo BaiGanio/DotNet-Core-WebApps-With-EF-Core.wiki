@@ -36,8 +36,10 @@ _Week 4_
 `Week 7`
 * _What is `project burn rate` and how I'm involve in it!_
 * _Do some basic services: notification, log & etc.:_
-    - implement simple email sending functionality - confirmation link after registration
-    - implement simple log functionality - catch & display errors
+  - _implement simple email sending functionality_
+    - _ex: confirmation link after registration_
+  - _implement simple log functionality_ 
+    - catch & display errors
 ***
 **Week 8**
 * Do some basic authorization management
