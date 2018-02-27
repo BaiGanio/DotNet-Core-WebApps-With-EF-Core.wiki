@@ -8,15 +8,15 @@ _Welcome to our `wiki`! Feel free to explore._
 * _help page -> click [[`here!`|week 1 in class]]_
 * _help books -> [`Object Oriented Programming C# Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf) | [`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)_
 ***
-**Week 2** 
-* EF Basics - Db1st with local SQL Server instance.
-* `Geography` create database sql script -> click _[here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-Geography-Database-SQL-Server.sql)_
-* `Geography` console app demo code - > click _[here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)_
+`Week 2`
+* _EF Basics - Db1st with local SQL Server instance._
+* _`Geography` create database sql script -> click [`here!`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-Geography-Database-SQL-Server.sql)_
+* _`Geography` console app demo code - > click [`here!`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)_
 ***
-**Week 3**
-* Do some project hosting -> _[`AppHarbor`](https://appharbor.com/)_ with free `Yocto SQL Server` provider.
-* `TechCorp` create database sql script -> click _[here!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)_
-* `TechCorp` Yocto SQL Server _[credentials!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)_
+`Week 3`
+* _Do some project hosting -> [`AppHarbor`](https://appharbor.com/) with free `Yocto SQL Server` provider._
+* _`TechCorp` create database sql script -> click [`here!`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)_
+* _`TechCorp` Yocto SQL Server _[credentials!](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)_
 * Configure `AppHarbor` -> click _[[here!|create appharbor app with sql]]_
 * help book -> _[`Entity Framework Code First Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf)_
 ***
