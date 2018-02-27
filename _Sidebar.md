@@ -6,7 +6,8 @@
   - _[[GitHub|https://github.com/]]_ `(required)` 
   - _[[AppHarbor|https://appharbor.com/]]_ `(optional)` 
   - _[[Azure|https://azure.microsoft.com/en-us/free/]]_ `(optional)`
-- _Comes in handy_
+***
+`comes in handy`
   - _[Course performance & goals](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20DB%20Apps.pdf)_
   - _[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG) of the course_
   - Current projects:
