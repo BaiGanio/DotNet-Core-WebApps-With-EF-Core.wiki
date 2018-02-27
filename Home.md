@@ -40,7 +40,7 @@ _Week 4_
   - implement simple email sending functionality
     - _ex: confirmation link after registration_
   - implement simple log functionality 
-    - ex: catch errors & add them to db
+    - _ex: catch errors & add them to db_
 ***
 **Week 8**
 * Do some basic authorization management
