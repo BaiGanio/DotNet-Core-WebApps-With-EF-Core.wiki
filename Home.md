@@ -15,6 +15,9 @@ _`Week 3`_
 * Do some basic objects modeling.
 * Do some project hosting -> Web App on [`AppHarbor`](https://appharbor.com/) with free `SQL Server` provider.
 * EF Basics - Code1st with external SQL Server instance. `part 1`
+- _Configure AppHarbor_
+    - _[[wiki|create appharbor app with sql]] help page_
+    - _[video](https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9&t=0s) `(bg)`_
 ***
 _`Week 4`_
 * Look at some boilerplates. `part 2`
