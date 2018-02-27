@@ -20,8 +20,8 @@ _Craftsman menu_<br/>
 ***
 `comes in handy`
 - _week 1_
-   - _[[help page|week 1 in class]]_
-   - _help books_
+  - _[[help page|week 1 in class]]_
+  - _help books_
     - _[`OOP C# Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf)_
     - _[`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)_
 - _week 2_
