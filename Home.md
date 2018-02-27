@@ -16,9 +16,10 @@ _`Week 3`_
 * Do some project hosting -> Web App on [`AppHarbor`](https://appharbor.com/) with free `SQL Server` provider.
 * EF Basics - Code1st with external SQL Server instance. `part 1`
 - _Configure AppHarbor_
-    - _[[wiki|create appharbor app with sql]] help page_
-    - _Setting up AppHarbor - [video](https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9) `(bg)`_
-    - _Setting up External SQL db- [video](https://www.youtube.com/watch?v=HUT98Q6G7gk&index=10&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG) `(bg)`_
+  - _[[wiki|create appharbor app with sql]] help page_
+  - _[video](https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9) `(bg)`_
+- _Setting up External SQL db_
+  - _[video](https://www.youtube.com/watch?v=HUT98Q6G7gk&index=10&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG) `(bg)`_
 
 ***
 _`Week 4`_
