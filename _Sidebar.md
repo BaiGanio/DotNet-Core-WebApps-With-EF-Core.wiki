@@ -1,4 +1,4 @@
-_Craftsman menu_
+_Craftsman menu_<br/>
 ***
 `required tools`
   - _[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)_ `(required)`
