@@ -50,5 +50,5 @@ _Welcome to our `wiki`! Feel free to explore._
 ***
 
 **(BG) TEAM:** 
-* [[Дейвид Младенов|https://github.com/deivid7007]]
-* [[Любен Киков|https://github.com/BaiGanio]]
+* [[deivid Mladenov|https://github.com/deivid7007]]
+* [[Lyuben Kikov|https://github.com/BaiGanio]]
