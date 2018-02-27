@@ -6,7 +6,15 @@
   - _[[GitHub|https://github.com/]]_ `(required)` 
   - _[[AppHarbor|https://appharbor.com/]]_ `(optional)` 
   - _[[Azure|https://azure.microsoft.com/en-us/free/]]_ `(optional)`
-- _Application related_
+- _Comes in handy_
+  - _[Course performance & goals](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20DB%20Apps.pdf)_
+  - _[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG) of the course_
+  - Current projects:
+    - branches: _[`itgigs-webapp`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/itgigs-webapp)_
+    - help pages: _[`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)_
+  - _[[pdf books|pdf books]]_
+  - _[[sql scripts|sql scripts]]_ - still in progress!!! 
+***
     - _[[fire up the project|fire up the project]]_
     - _[[build app for production|build app for production]]_
 - _Comes in handy_
