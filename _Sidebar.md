@@ -11,17 +11,6 @@
   - _[Course performance & goals](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20DB%20Apps.pdf)_
   - _[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG) of the course_
   - Current projects:
-    <details>
-  <summary>Helpful links</summary>
-    <ul>
-      <li> markdown list 1</li>
-        <ul>
-          <li> nested list 1</li>
-          <li> nested list 2</li>
-        </ul>
-      <li> markdown list 2</li>
-  </ul>
-  </details>
     - branches: _[`itgigs-webapp`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/itgigs-webapp)_
     - help pages: _[`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)_
   - _[[pdf books|pdf books]]_
@@ -31,13 +20,9 @@
   - _Comes in handy_
     - _[[build app for gh-pages|build app for gh-pages]]_
     - _[[angular cli commands|angular cli commands]]_ 
-
 ***
-
 `others`
-
 - _items:_
-
  <details>
   <summary>Helpful links</summary>
     <ul>
