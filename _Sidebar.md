@@ -44,16 +44,16 @@ _Craftsman menu_<br/>
     - _google.com/blocked_
 ***
 `others`
-- _items:_
+
  <details>
-  <summary>dropdown</summary>
+  <summary>External links</summary>
     <ul>
-      <li> _list 1_</li>
+      <li>list 1</li>
         <ul>
-          <li> nested list 1</li>
-          <li> nested list 2</li>
+          <li>nested link 1</li>
+          <li>nested link2</li>
         </ul>
-      <li> list 2</li>
+      <li>link 1</li>
   </ul>
 </details>
 
