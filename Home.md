@@ -17,7 +17,7 @@ _`Week 3`_
 * EF Basics - Code1st with external SQL Server instance. `part 1`
 - _Configure AppHarbor_
     - _[[wiki|create appharbor app with sql]] help page_
-    - _[video Setting up development environment - AppHarbor](https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9) `(bg)`_
+    - _Setting up development environment - AppHarbor - [video](https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9) `(bg)`_
 ***
 _`Week 4`_
 * Look at some boilerplates. `part 2`
