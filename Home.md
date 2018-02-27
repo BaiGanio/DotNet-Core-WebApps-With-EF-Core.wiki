@@ -5,7 +5,7 @@ _Welcome to our `wiki`! Feel free to explore._
 * _Basic OOP recall -> deal with few ducks._
 * _Showing Strategy Design Pattern._
 * _`SimUDuck` console app demo code -> click [`here!`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp)_
-* _help page -> click [[`here!`|week 1 in class]]_
+* _help page -> click [`here!`|week 1 in class]_
 * _help books -> [`Object Oriented Programming C# Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf) | [`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)_
 ***
 `Week 2`
