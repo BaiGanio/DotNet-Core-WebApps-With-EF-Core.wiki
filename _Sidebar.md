@@ -48,7 +48,7 @@ _Craftsman menu_<br/>
  <details>
   <summary>dropdown</summary>
     <ul>
-      <li> list 1</li>
+      <li> _list 1_</li>
         <ul>
           <li> nested list 1</li>
           <li> nested list 2</li>
