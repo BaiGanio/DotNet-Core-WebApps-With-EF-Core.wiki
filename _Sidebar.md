@@ -46,14 +46,15 @@ _Craftsman menu_<br/>
 `others`
 - _items:_
  <details>
-  <summary>Helpful links</summary>
+  <summary>dropdown</summary>
     <ul>
-      <li> markdown list 1</li>
+      <li> list 1</li>
         <ul>
           <li> nested list 1</li>
           <li> nested list 2</li>
         </ul>
-      <li> markdown list 2</li>
+      <li> list 2</li>
   </ul>
-  </details>
+</details>
+
 ***
