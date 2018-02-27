@@ -35,6 +35,7 @@ _Week 4_
 ***
 `Week 7`
 * _What is `project burn rate` and how I'm involve in it!_
+* _Showing Singleton Design Pattern._
 * _Do some basic services: notification, log & etc.:_
   - _implement simple email sending functionality_
     - _ex: confirmation link after registration_
