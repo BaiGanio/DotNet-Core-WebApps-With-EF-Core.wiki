@@ -21,7 +21,7 @@ _Craftsman menu_<br/>
 `comes in handy`
 
 <details>
-<summary>week 1 - Basic OOP recall</summary>
+<summary>week 1 - basic OOP recall</summary>
 	<ul>
 	    <li>[[wiki|week 1 in class]] help page</li>
 	    <li>help books</li>
@@ -57,7 +57,7 @@ _Craftsman menu_<br/>
 
 ***
 <details>
-<summary>week 3</summary>
+<summary>week 3 - code1st with external db</summary>
     <ul>
 		<li>TechCorp</li>
         <ul>
