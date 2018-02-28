@@ -42,7 +42,7 @@ _Craftsman menu_<br/>
 
 ***
 <details>
-    <summary>week 2 - db1st with local db instance</summary>
+    <summary>week 2 - db1st with local db</summary>
     <ul>
         <li>Geography create db sql script</li>
 		<ul>
