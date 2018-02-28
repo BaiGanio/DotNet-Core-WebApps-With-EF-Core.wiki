@@ -1,6 +1,6 @@
 _Craftsman menu_<br/>
 ***
-_`required tools`_
+`required tools`
   - _[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)_ `(required)`
   - _[Visual Studio Code](https://code.visualstudio.com/Download)_ `(optional)`
   - _[[Git|https://git-scm.com/downloads]]_ `(required)`
@@ -9,7 +9,7 @@ _`required tools`_
   - _[[Azure|https://azure.microsoft.com/en-us/free/]]_ `(optional)`
   - _[[Kinvey|https://www.kinvey.com/]]_ `(optional)`
 ***
-_`useful things`_
+`useful things`
   - _[Course performance & goals](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20DB%20Apps.pdf)_
   - _[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG) of the course_
   - _Current projects:_
@@ -18,7 +18,7 @@ _`useful things`_
   - _[[sql scripts|sql scripts]]_ 
   - _[`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)_
 ***
-_`comes in handy`_
+`comes in handy`
 
 <details>
 <summary>week 1</summary>
