@@ -78,7 +78,7 @@ _Craftsman menu_<br/>
 			<li>
 				<a href="https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9">
 				video
-				</a> (bg)
+				</a> <b>(bg)</b>
 			</li>
         </ul>
 		<li>Setting up External SQL db</li>
@@ -86,7 +86,7 @@ _Craftsman menu_<br/>
 			<li>
 				<a href="https://www.youtube.com/watch?v=HUT98Q6G7gk&index=10&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG">
 				video
-				</a> (bg)
+				</a> <b>(bg)</b>
 			</li>
         </ul>
 		<li>help books</li>
@@ -106,19 +106,26 @@ _Craftsman menu_<br/>
 </details>
 
 ***
-- _week 4_
-  - _[[Create web app + SQL|create azure web app with sql]] on Azure_
-  - _Get your Azure [[db connection string|azure db connection string]]_
-  - _Trick Azure [[db firewall|azure db firewall]] restrictions_
-  - _Configure Azure [[deployments option|azure deploy from github]] & find app url_ 
-  - _Speed up deployment time using Azure [[publishing profile|azure publishing profile for vs]] for VS_
+<details>
+<summary>week 4</summary>
+    <ul>
+		<li>[[Create web app + SQL|create azure web app with sql]] on Azure</li>
+        <li>Get your Azure [[db connection string|azure db connection string]]</li>
+        <li>Trick Azure [[db firewall|azure db firewall]] restrictions</li>
+        <li>Configure Azure [[deployments option|azure deploy from github]] & find app url</li>
+        <li>Speed up deployment time using Azure [[publishing profile|azure publishing profile for vs]] for VS</li>
+  </ul>
+</details>
+
+***
+
 - _week 7_
   - `gmail`
     - _[allow less secure apps](https://myaccount.google.com/u/0/lesssecureapps?pageId=none)_ 
     - _google.com/blocked_
 	
 ***
-_`others`_
+`others`
 
 <details>
   <summary>External links</summary>
