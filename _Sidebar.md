@@ -22,6 +22,7 @@ _Craftsman menu_<br/>
  <details>
   <summary>week 1</summary>
     <ul>
+      <li>[[wiki|week 1 in class]] help page</li>
       <li>help books</li>
         <ul>
           <li>
@@ -29,18 +30,17 @@ _Craftsman menu_<br/>
             OOP C# Succinctly
             </a>
           </li>
-          <li>nested link2</li>
+          <li>
+            <a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf">
+            VS2017 Succinctly
+            </a>
+          </li>
         </ul>
-      <li>[[help page|week 1 in class]]</li>
   </ul>
 </details>
 
 
-- _week 1_
-  - _[[help page|week 1 in class]]_
-  - _help books_
-    - _[`OOP C# Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf)_
-    - _[`VS2017 Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/VS2017_Succinctly1.pdf)_
+***
 - _week 2_
   - _[`Geography` create db sql script](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-Geography-Database-SQL-Server.sql)_
 - _week 3_
