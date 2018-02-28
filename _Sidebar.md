@@ -20,73 +20,99 @@ _Craftsman menu_<br/>
 ***
 `comes in handy`
 
- <details>
-  <summary>week 1</summary>
-    <ul>
-      <li>[[wiki|week 1 in class]] help page</li>
-      <li>help books</li>
-        <ul>
-          <li>
-            <a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf">
-            OOP C# Succinctly
-            </a>
-          </li>
-          <li>
-            <a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf">
-            VS2017 Succinctly
-            </a>
-          </li>
-        </ul>
-  </ul>
+<details>
+<summary>week 1</summary>
+	<ul>
+	    <li>[[wiki|week 1 in class]] help page</li>
+	    <li>help books</li>
+		<ul>
+		  <li>
+			<a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf">
+			OOP C# Succinctly
+			</a>
+		  </li>
+		  <li>
+			<a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf">
+			VS2017 Succinctly
+			</a>
+		  </li>
+		</ul>
+	</ul>
 </details>
 
 ***
- <details>
-  <summary>week 2</summary>
+<details>
+    <summary>week 2</summary>
     <ul>
-      <li>Geography create db sql script</li>
-        <ul>
-          <li>
-            <a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/Create-Geography-Database-SQL-Server.sql">
-            raw text
-            </a>
-          </li>
-        </ul>
+        <li>Geography create db sql script</li>
+		<ul>
+		  <li>
+			<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/Create-Geography-Database-SQL-Server.sql">
+			raw text
+			</a>
+		  </li>
+		</ul>
   </ul>
 </details>
 
 ***
 <details>
-  <summary>week 3</summary>
+<summary>week 3</summary>
     <ul>
-      <li>Configure AppHarbor</li>
+		<li>
+			<a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql">
+			TechCorp create db sql script
+			</a>
+		</li>
+		<li>
+			<a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt">
+			TechCorp SQL Server credentials
+			</a>
+		</li>
+        <li>Configure AppHarbor</li>
         <ul>
-          <li>[[wiki|create appharbor app with sql]] help page</li>
-          <li>
-            <a href="https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9">
-            video <b>bg</b>
-            </a>
-          </li>
-          <li>
-            <a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf">
-            VS2017 Succinctly
-            </a>
-          </li>
+			<li>[[wiki|create appharbor app with sql]] help page</li>
+			<li>
+				<a href="https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9">
+				video <b>(bg)</b>
+				</a>
+			</li>
         </ul>
+		<li>Setting up External SQL db</li>
+        <ul>
+			<li>
+				<a href="https://www.youtube.com/watch?v=HUT98Q6G7gk&index=10&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG">
+				video <b>(bg)</b>
+				</a>
+			</li>
+        </ul>
+		<li>help books</li>
+        <ul>
+			<li>
+				<a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf">
+				VS2017 Succinctly
+				</a>
+			</li>
+			<li>
+				<a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf">
+				Entity Framework Code First Succinctly
+				</a>
+			</li>
+        </ul>		
   </ul>
 </details>
 
 ***
 - __
-  - _[`TechCorp` create db sql script](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)_
-  - _[`TechCorp` SQL Server credentials](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)_
+  - _[`]()_
+  - _[`]()_
   - __
     - __
     - _[]() `(bg)`_
-  - _Setting up External SQL db_
-    - _[video](https://www.youtube.com/watch?v=HUT98Q6G7gk&index=10&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG) `(bg)`_ 
-  - _help books_ 
-    - _[`Entity Framework Code First Succinctly`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Entity_Framework_Code_First_Succinctly.pdf)_
+  - __
+    - _[video]() `(bg)`_ 
+  - __ 
+    - _[``]()_
 - _week 4_
   - _[[Create web app + SQL|create azure web app with sql]] on Azure_
   - _Get your Azure [[db connection string|azure db connection string]]_
@@ -100,15 +126,15 @@ _Craftsman menu_<br/>
 ***
 `others`
 
- <details>
+<details>
   <summary>External links</summary>
-    <ul>
-      <li>list 1</li>
-        <ul>
-          <li>nested link 1</li>
-          <li>nested link2</li>
-        </ul>
-      <li>link 1</li>
+  <ul>
+    <li>list 1</li>
+	<ul>
+	  <li>nested link 1</li>
+	  <li>nested link2</li>
+	</ul>
+    <li>link 1</li>
   </ul>
 </details>
 
