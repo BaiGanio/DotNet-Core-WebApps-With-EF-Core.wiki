@@ -78,7 +78,7 @@ _Craftsman menu_<br/>
 			<li>
 				<a href="https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9">
 				video
-				</a> <b>(bg)</b>
+				</a> (bg)
 			</li>
         </ul>
 		<li>Setting up External SQL db</li>
@@ -86,7 +86,7 @@ _Craftsman menu_<br/>
 			<li>
 				<a href="https://www.youtube.com/watch?v=HUT98Q6G7gk&index=10&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG">
 				video
-				</a> <b>(bg)</b>
+				</a> (bg)
 			</li>
         </ul>
 		<li>help books</li>
