@@ -53,13 +53,35 @@ _Craftsman menu_<br/>
   </ul>
 </details>
 
+<details>
+  <summary>week 3</summary>
+    <ul>
+      <li>Configure AppHarbor</li>
+        <ul>
+          <li>[[wiki|create appharbor app with sql]] help page</li>
+          <li>
+            <a href="https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9">
+            video <b>bg</b>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf">
+            VS2017 Succinctly
+            </a>
+          </li>
+        </ul>
+  </ul>
+</details>
+
+
+
 ***
-- _week 3_
+- __
   - _[`TechCorp` create db sql script](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)_
   - _[`TechCorp` SQL Server credentials](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)_
-  - _Configure AppHarbor_
-    - _[[wiki|create appharbor app with sql]] help page_
-    - _[video](https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9) `(bg)`_
+  - __
+    - __
+    - _[]() `(bg)`_
   - _Setting up External SQL db_
     - _[video](https://www.youtube.com/watch?v=HUT98Q6G7gk&index=10&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG) `(bg)`_ 
   - _help books_ 
