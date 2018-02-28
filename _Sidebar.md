@@ -21,7 +21,7 @@ _Craftsman menu_<br/>
 `comes in handy`
 
 <details>
-<summary>week 1</summary>
+<summary>week 1 - Basic OOP recall</summary>
 	<ul>
 	    <li>[[wiki|week 1 in class]] help page</li>
 	    <li>help books</li>
