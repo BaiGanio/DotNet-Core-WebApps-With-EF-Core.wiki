@@ -19,6 +19,23 @@ _Craftsman menu_<br/>
   - _[`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)_
 ***
 `comes in handy`
+ <details>
+  <summary>week 1</summary>
+    <ul>
+      <li>help books</li>
+        <ul>
+          <li>
+            <a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/pdf%20books/Object_Oriented_Programming_C_Sharp_Succinctly.pdf">
+            OOP C# Succinctly
+            </a>
+          </li>
+          <li>nested link2</li>
+        </ul>
+      <li>[[help page|week 1 in class]]</li>
+  </ul>
+</details>
+
+
 - _week 1_
   - _[[help page|week 1 in class]]_
   - _help books_
