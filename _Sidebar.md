@@ -42,7 +42,7 @@ _Craftsman menu_<br/>
  <details>
   <summary>week 2</summary>
     <ul>
-      <li>Geography` create db sql script</li>
+      <li>Geography create db sql script</li>
         <ul>
           <li>
             <a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/Create-Geography-Database-SQL-Server.sql">
