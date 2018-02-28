@@ -102,7 +102,7 @@ _Craftsman menu_<br/>
 				</a>
 			</li>
         </ul>		
-  </ul>
+    </ul>
 </details>
 
 ***
@@ -114,15 +114,28 @@ _Craftsman menu_<br/>
         <li>Trick Azure [[db firewall|azure db firewall]] restrictions</li>
         <li>Configure Azure [[deployments option|azure deploy from github]] & find app url</li>
         <li>Speed up deployment time using Azure [[publishing profile|azure publishing profile for vs]] for VS</li>
-  </ul>
+    </ul>
 </details>
 
 ***
-
-- _week 7_
-  - `gmail`
-    - _[allow less secure apps](https://myaccount.google.com/u/0/lesssecureapps?pageId=none)_ 
-    - _google.com/blocked_
+<details>
+<summary>week 7</summary>
+    <ul>
+		<li>gmail</li>
+		<ul>
+			<li>
+				<a href="https://myaccount.google.com/u/0/lesssecureapps?pageId=none">
+				allow less secure apps
+				</a>
+			</li>
+			<li>
+				<a href="google.com/blocked">
+				google.com/blocked
+				</a>
+			</li>
+        </ul>
+    </ul>
+</details>
 	
 ***
 `others`
