@@ -39,10 +39,21 @@ _Craftsman menu_<br/>
   </ul>
 </details>
 
+ <details>
+  <summary>week 2</summary>
+    <ul>
+      <li>Geography` create db sql script</li>
+        <ul>
+          <li>
+            <a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/Create-Geography-Database-SQL-Server.sql">
+            raw text
+            </a>
+          </li>
+        </ul>
+  </ul>
+</details>
 
 ***
-- _week 2_
-  - _[`Geography` create db sql script](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-Geography-Database-SQL-Server.sql)_
 - _week 3_
   - _[`TechCorp` create db sql script](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql)_
   - _[`TechCorp` SQL Server credentials](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt)_
