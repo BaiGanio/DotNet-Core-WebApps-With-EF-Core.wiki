@@ -6,7 +6,7 @@ _`Week 1`_
 * Showing Strategy Design Pattern.
 * `SimUDuck` console app demo code -> click [`here!`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp)
 ***
-`Week 2`
+_`Week 2`_
 * EF Basics - Db1st with local SQL Server instance.
 * `Geography` console app demo code - > click [`here!`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%202)
 ***
