@@ -19,6 +19,7 @@ _Craftsman menu_<br/>
   - _[`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)_
 ***
 `comes in handy`
+
  <details>
   <summary>week 1</summary>
     <ul>
@@ -38,7 +39,7 @@ _Craftsman menu_<br/>
         </ul>
   </ul>
 </details>
-
+***
  <details>
   <summary>week 2</summary>
     <ul>
@@ -52,7 +53,7 @@ _Craftsman menu_<br/>
         </ul>
   </ul>
 </details>
-
+***
 <details>
   <summary>week 3</summary>
     <ul>
