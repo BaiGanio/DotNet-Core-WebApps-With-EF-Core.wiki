@@ -54,6 +54,7 @@ _Craftsman menu_<br/>
         </ul>
   </ul>
 </details>
+
 ***
 <details>
   <summary>week 3</summary>
@@ -74,8 +75,6 @@ _Craftsman menu_<br/>
         </ul>
   </ul>
 </details>
-
-
 
 ***
 - __
