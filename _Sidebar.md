@@ -39,6 +39,7 @@ _Craftsman menu_<br/>
         </ul>
   </ul>
 </details>
+
 ***
  <details>
   <summary>week 2</summary>
