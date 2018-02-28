@@ -1,6 +1,6 @@
 _Craftsman menu_<br/>
 ***
-`required tools`
+_`required tools`_
   - _[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)_ `(required)`
   - _[Visual Studio Code](https://code.visualstudio.com/Download)_ `(optional)`
   - _[[Git|https://git-scm.com/downloads]]_ `(required)`
@@ -77,16 +77,16 @@ _Craftsman menu_<br/>
 			<li>[[wiki|create appharbor app with sql]] help page</li>
 			<li>
 				<a href="https://www.youtube.com/watch?v=XVV7hzoixzc&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG&index=9">
-				video <b>(bg)</b>
-				</a>
+				video
+				</a> <b>(bg)</b>
 			</li>
         </ul>
 		<li>Setting up External SQL db</li>
         <ul>
 			<li>
 				<a href="https://www.youtube.com/watch?v=HUT98Q6G7gk&index=10&list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG">
-				video <b>(bg)</b>
-				</a>
+				video
+				</a> <b>(bg)</b>
 			</li>
         </ul>
 		<li>help books</li>
