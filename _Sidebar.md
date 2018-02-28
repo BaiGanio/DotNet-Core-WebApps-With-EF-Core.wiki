@@ -59,16 +59,19 @@ _Craftsman menu_<br/>
 <details>
 <summary>week 3</summary>
     <ul>
-		<li>
-			<a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql">
-			TechCorp create db sql script
-			</a>
-		</li>
-		<li>
-			<a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt">
-			TechCorp SQL Server credentials
-			</a>
-		</li>
+		<li>TechCorp</li>
+        <ul>
+			<li>
+				<a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql">
+				TechCorp create db sql script
+				</a>
+			</li>
+			<li>
+				<a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/techcorp-db-credentials.txt">
+				TechCorp SQL Server credentials
+				</a>
+			</li>
+        </ul>
         <li>Configure AppHarbor</li>
         <ul>
 			<li>[[wiki|create appharbor app with sql]] help page</li>
@@ -103,16 +106,6 @@ _Craftsman menu_<br/>
 </details>
 
 ***
-- __
-  - _[`]()_
-  - _[`]()_
-  - __
-    - __
-    - _[]() `(bg)`_
-  - __
-    - _[video]() `(bg)`_ 
-  - __ 
-    - _[``]()_
 - _week 4_
   - _[[Create web app + SQL|create azure web app with sql]] on Azure_
   - _Get your Azure [[db connection string|azure db connection string]]_
@@ -123,6 +116,7 @@ _Craftsman menu_<br/>
   - `gmail`
     - _[allow less secure apps](https://myaccount.google.com/u/0/lesssecureapps?pageId=none)_ 
     - _google.com/blocked_
+	
 ***
 `others`
 
