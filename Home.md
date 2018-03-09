@@ -58,6 +58,7 @@ _`Week 7`_
 * Why should I care for the UI.
   - advance UEX with some JS libraries
 * Consultations on courseworks.
+[Project url's](https://docs.google.com/spreadsheets/d/10vpxUix9T7psdfntRXAjFTnomI5cNrSS9krEejZ8YdA/edit?usp=sharing)
 ***
 
 **(BG) TEAM:** 
