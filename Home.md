@@ -62,6 +62,7 @@ _`Week 7`_
 **Week 10**
 * Project defence.
   - [Project url's](https://docs.google.com/spreadsheets/d/10vpxUix9T7psdfntRXAjFTnomI5cNrSS9krEejZ8YdA/edit?usp=sharing)
+***
 
 **(BG) TEAM:** 
 * [[Deivid Mladenov|https://github.com/deivid7007]]
