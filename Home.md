@@ -62,6 +62,7 @@ _`Week 7`_
 **Week 10**
 * Project defence.
   - [Project url's](https://docs.google.com/spreadsheets/d/10vpxUix9T7psdfntRXAjFTnomI5cNrSS9krEejZ8YdA/edit?usp=sharing)
+  - [Final scores](https://docs.google.com/spreadsheets/d/1aIGvpQyEjWr6ZI3lL5SocKmDbZ82EqG5q4fAN6AfNFw/edit?usp=sharing)
 ***
 
 **(BG) TEAM:** 
