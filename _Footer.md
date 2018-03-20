@@ -2,7 +2,7 @@
 _seeing innovations_
 ***
 How to get in touch?
-  - Email us anytime @: _`exceptionhelper@gmail.com`._ 
+  - Email us anytime @: _`exceptionhelper@gmail.com`_ 
     - _Feel free to mail any of our team members for help._
     - _We'll try our best to respond @ 24 hours period._
   - Where to find us: 
