@@ -1,6 +1,6 @@
 _Welcome to our `wiki`! Feel free to explore._
 ***
-
+## Exam retake - 30.03.2018 г. (петък) от 10:30 ч. в 531 к.з.
 _`Week 1`_
 * Basic OOP recall -> deal with few ducks.
 * Showing Strategy Design Pattern.
