@@ -1,5 +1,6 @@
 #### _Welcome to our `wiki`! Feel free to explore._<br/>
-#### Check out our latest course topics from [https://baiganio.github.io/pu-db-apps-with-ef/](https://baiganio.github.iopu-db-apps-with-ef/)
+Check out our latest course topics from our `official site` 
+- [https://baiganio.github.io/pu-db-apps-with-ef/](https://baiganio.github.iopu-db-apps-with-ef/)
 ***
 ## Exam retake - 30.03.2018 г. (петък) от 10:30 ч. в 531 к.з.
 ***
