@@ -8,6 +8,8 @@
   - _[[Azure|https://azure.microsoft.com/en-us/free/]]_ `(required)`
   - _[[Azure DevOps|https://azure.microsoft.com/en-us/services/devops/]]_ `(required)`
 ***
+#### `Internal resources`
+***
 #### `External resources`
 - _[Software Technologies - june 2016 by SoftUni](https://softuni.bg/trainings/1390/software-technologies-june-2016)_
 - _[C# MVC Frameworks - ASP.NET Core - October 2017 by SoftUni](https://softuni.bg/trainings/1797/c-sharp-mvc-frameworks-asp-net-core-october2017/internal#lesson-7044)_
