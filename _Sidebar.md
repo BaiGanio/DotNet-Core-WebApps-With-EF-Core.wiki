@@ -1,6 +1,6 @@
 ### _Craftsman menu_<br/>
 ***
-#### `Required Tools 4 Course`
+#### `Required Tools 4 Course : `
   - _[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)_ `(required)`
   - _[[Git|https://git-scm.com/downloads]]_ `(required)`
   - _[[GitHub|https://github.com/]]_ `(optional)` 
