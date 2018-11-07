@@ -2,12 +2,10 @@
 ***
 #### `Required Tools`
   - _[Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)_ `(required)`
-  - _[Visual Studio Code](https://code.visualstudio.com/Download)_ `(optional)`
   - _[[Git|https://git-scm.com/downloads]]_ `(required)`
   - _[[GitHub|https://github.com/]]_ `(required)` 
-  - _[[AppHarbor|https://appharbor.com/]]_ `(optional)` 
-  - _[[Azure|https://azure.microsoft.com/en-us/free/]]_ `(optional)`
-  - _[[Kinvey|https://www.kinvey.com/]]_ `(optional)`
+  - _[[AppHarbor|https://appharbor.com/]]_ `(required)` 
+  - _[[Azure|https://azure.microsoft.com/en-us/free/]]_ `(required)`
 ***
 #### `External resources`
 - _[Software Technologies - june 2016 by SoftUni](https://softuni.bg/trainings/1390/software-technologies-june-2016)_
