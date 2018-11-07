@@ -9,6 +9,10 @@ _Craftsman menu_<br/>
   - _[[Azure|https://azure.microsoft.com/en-us/free/]]_ `(optional)`
   - _[[Kinvey|https://www.kinvey.com/]]_ `(optional)`
 ***
+### External resources
+- _[Software Technologies - june 2016 by SoftUni](https://softuni.bg/trainings/1390/software-technologies-june-2016)_
+- _[C# MVC Frameworks - ASP.NET Core - October 2017 by SoftUni](https://softuni.bg/trainings/1797/c-sharp-mvc-frameworks-asp-net-core-october2017/internal#lesson-7044)_
+***
 `useful things`
   - _[Course performance & goals](https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20DB%20Apps.pdf)_
   - _[YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAnRMlHc9X4QuAT61hogJunG) of the course_
