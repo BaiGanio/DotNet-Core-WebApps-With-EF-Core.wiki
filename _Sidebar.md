@@ -1,3 +1,5 @@
+#### `Official site`
+- _[https://baiganio.github.io/pu-db-apps-with-ef/](https://baiganio.github.io/pu-db-apps-with-ef/)_
 ### _Craftsman menu_<br/>
 ***
 #### `Required Tools 4 Course`
