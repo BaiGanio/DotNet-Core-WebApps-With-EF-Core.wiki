@@ -6,6 +6,7 @@
   - _[[GitHub|https://github.com/]]_ `(required)` 
   - _[[AppHarbor|https://appharbor.com/]]_ `(required)` 
   - _[[Azure|https://azure.microsoft.com/en-us/free/]]_ `(required)`
+  - _[[Azure DevOps|https://azure.microsoft.com/en-us/services/devops/]]_
 ***
 #### `External resources`
 - _[Software Technologies - june 2016 by SoftUni](https://softuni.bg/trainings/1390/software-technologies-june-2016)_
