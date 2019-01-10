@@ -27,7 +27,7 @@
 #### `Internal resources`
 
 <details>
-<summary>week 1 - basic OOP recall</summary>
+<summary>Basic OOP recall</summary>
 	<ul>
 	    <li>[[wiki|week 1 in class]] help page</li>
 	    <li>help books</li>
