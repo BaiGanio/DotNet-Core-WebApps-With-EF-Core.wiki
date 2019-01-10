@@ -125,7 +125,7 @@
 
 ***
 <details>
-<summary>week 7</summary>
+<summary>Others</summary>
     <ul>
 		<li>gmail</li>
 		<ul>
