@@ -48,9 +48,9 @@
 
 ***
 <details>
-    <summary>week 2 - db1st with local db</summary>
+    <summary>Database 1st with local db</summary>
     <ul>
-        <li>Geography create db sql script</li>
+        <li>Geography db sql script</li>
 		<ul>
 		  <li>
 			<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/Create-Geography-Database-SQL-Server.sql">
@@ -63,13 +63,13 @@
 
 ***
 <details>
-<summary>week 3 - code1st with external db instance (part1)</summary>
+<summary>Code1st with external db instance (part1)</summary>
     <ul>
 		<li>TechCorp</li>
         <ul>
 			<li>
 				<a href="https://github.com/BaiGanio/PU-DB-Apps-with-EF/blob/master/useful-things/Create-TechCorpDB-MS-SQL.sql">
-				TechCorp create db sql script
+				TechCorp db sql script
 				</a>
 			</li>
 			<li>
