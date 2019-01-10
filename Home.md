@@ -4,7 +4,10 @@ Check out our latest course topics from our `official gh-pages site`
 ***
 ## Exam retake - 30.03.2018 г. (петък) от 10:30 ч. в 531 к.з.
 ***
-_`Week 1`_
+_`Week 1` 2019_
+* [Fill your data here!](https://docs.google.com/spreadsheets/d/1C0mYlELNawu45hj_OcZrpSuIk6ZC8ZJ-ZXhJ5u0bHRE/edit?usp=sharing)
+---
+_`Week 1` 2018_
 * Basic OOP recall -> deal with few ducks.
 * Showing Strategy Design Pattern.
 * `SimUDuck` console app demo code -> click [`here!`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/master/Week%201/SimUDuckApp)
