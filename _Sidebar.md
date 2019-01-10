@@ -23,6 +23,8 @@
   - _[[pdf books|pdf books]]_
   - _[[sql scripts|sql scripts]]_ 
   - _[`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)_
+  - _Old editions:_
+    - _[2018 topics](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/2018-topics)_
 ***
 #### `Internal resources`
 
