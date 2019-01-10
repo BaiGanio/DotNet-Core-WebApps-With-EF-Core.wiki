@@ -113,7 +113,7 @@
 
 ***
 <details>
-<summary>week 4 - code1st with external db instance (part2)</summary>
+<summary>Code1st with external db instance (part2)</summary>
     <ul>
 		<li>[[Create web app + SQL|create azure web app with sql]] on Azure</li>
         <li>Get your Azure [[db connection string|azure db connection string]]</li>
