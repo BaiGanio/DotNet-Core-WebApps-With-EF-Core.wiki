@@ -7,8 +7,8 @@ Back to [[Home|Home]]
 * Implement your concrete classes.
 * Do your abstract class.
 
-<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/master/useful-things/SimUDuck-initial.png">
-    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/master/useful-things/SimUDuck-initial.png" />
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/common/useful-things/SimUDuck-initial.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-With-EF/common/useful-things/SimUDuck-initial.png" />
 </a>
 
 ***
@@ -19,8 +19,8 @@ Back to [[Home|Home]]
 * Include requirements, simple data, futures and etc.
 * Export your mind map.
 
-<a href="https://raw.githubusercontent.com/BaiGanio/Useful-Things/master/Mind%20Maps/DB%20Apps%20MindMap%20v1.png">
-    <img src="https://raw.githubusercontent.com/BaiGanio/Useful-Things/master/Mind%20Maps/DB%20Apps%20MindMap%20v1.png" />
+<a href="https://raw.githubusercontent.com/BaiGanio/Useful-Things/common/Mind%20Maps/DB%20Apps%20MindMap%20v1.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/Useful-Things/common/Mind%20Maps/DB%20Apps%20MindMap%20v1.png" />
 </a>
 
 ***
@@ -30,12 +30,12 @@ Back to [[Home|Home]]
 * How can I get one?
 * Export your class diagrams.
 
-<a href="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/master/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png">
-    <img src="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/master/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png" />
+<a href="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/common/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/Design-Patterns/common/Useful%20Things/Class%20diagrams/01.SimUDuck-ClassDiagram.png" />
 
 ***
 
-## Homework - Let's do some fightings.
+## Homework - Let's do some fighting.
 * Make a Kingdom squad of characters?
 * Each character should have abilities like fighting & doing a laundry?
 * Each character should have a weapon skill.
