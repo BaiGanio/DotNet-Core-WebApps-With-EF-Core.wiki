@@ -1,4 +1,4 @@
-#### `Official site of the course:`
+#### `Official course site:`
 - _[https://baiganio.github.io/pu-db-apps-with-ef/](https://baiganio.github.io/pu-db-apps-with-ef/)_
 ### _Craftsman menu_<br/>
 ***
