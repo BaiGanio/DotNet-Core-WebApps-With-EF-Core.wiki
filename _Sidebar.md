@@ -11,7 +11,7 @@
   - _[[Azure DevOps|https://azure.microsoft.com/en-us/services/devops/]]_ `(required)`
 ***
 #### `External resources`
-- _[Software Technologies - june 2016 by SoftUni](https://softuni.bg/trainings/1390/software-technologies-june-2016)_
+- _[Software Technologies - June 2016 by SoftUni](https://softuni.bg/trainings/1390/software-technologies-june-2016)_
 - _[C# MVC Frameworks - ASP.NET Core - October 2017 by SoftUni](https://softuni.bg/trainings/1797/c-sharp-mvc-frameworks-asp-net-core-october2017/internal#lesson-7044)_
 - _[ASP.NET Web API 2 external logins with Facebook and Google in Angular app](http://bitoftech.net/2014/08/11/asp-net-web-api-2-external-logins-social-logins-facebook-google-angularjs-app/)_
 ***
