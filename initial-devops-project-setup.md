@@ -56,3 +56,8 @@ Back to [[Home|Home]]
 </a>
 
 ***
+
+### Best developers always test 
+  - Clone the project on your local machine and make small changes in your `README.md` file
+  - Push this changes to the external repository to ensure your setup is working fine
+
