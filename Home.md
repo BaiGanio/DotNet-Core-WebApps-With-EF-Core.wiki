@@ -5,9 +5,9 @@
 ***
 _`Week 1` 2019_
 * Use `AppHarbor` for getting free SQL Server provider! 
-   - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/create-appharbor-app-with-sql)
+  - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/create-appharbor-app-with-sql)
 * Do some workshop - create initial Azure DevOps project
-- how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/initial-devops-project-setup)
+  - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/initial-devops-project-setup)
 
 **(BG) TEAM:** 
 * [[Deivid Mladenov|https://github.com/deivid7007]]
