@@ -75,3 +75,11 @@ Back to [[Home|Home]]
   - Clone the project on your local machine and make small changes in your `README.md` file
   - Push this changes to the external repository to ensure your setup is working fine
 
+<a href="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-with-updated-README.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-with-updated-README.png" />
+</a>
+
+***
+
+- End of story ;)
+
