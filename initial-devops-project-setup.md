@@ -40,11 +40,25 @@ Back to [[Home|Home]]
 </a>
 
   - Re-enter your project default page should be similar 
-  - No README.md is visible on this stage 'cus is empty
+  - No README.md is visible on this stage 'cus it's not configured yet
+  - Click on the pencil icon to be able to manage it
 
-<a href="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-initial-project-without-README.png">
-    <img src="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-initial-project-without-README.png" />
+<a href="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-include-README.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-include-README.png" />
 </a>
+
+  - It's a simple walk in the park 
+
+<a href="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-include-README-setup.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-include-README-setup.png" />
+</a>
+
+  - Which at the end should be like this one
+
+<a href="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-with-README.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-with-README.png" />
+</a>
+
 
 ***
 
