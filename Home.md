@@ -4,7 +4,7 @@
 
 ***
 _`Week 1` 2019_
-* Use `AppHarbor` support! 
+* Use `AppHarbor` for getting free SQL Server provider! 
    - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/create-appharbor-app-with-sql)
 
 **(BG) TEAM:** 
