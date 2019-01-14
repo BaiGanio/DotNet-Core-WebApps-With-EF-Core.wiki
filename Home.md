@@ -4,6 +4,8 @@
 
 ***
 _`Week 1` 2019_
+* Use `AppHarbor` support! 
+   - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/create-appharbor-app-with-sql)
 
 **(BG) TEAM:** 
 * [[Deivid Mladenov|https://github.com/deivid7007]]
