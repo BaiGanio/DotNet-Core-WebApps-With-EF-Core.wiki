@@ -23,6 +23,7 @@ Back to [[Home|Home]]
     <img src="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-initial-project-creation.png" />
 </a>
 
+
   - Once created - the project is visible under your organization home page
 
 <a href="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/devops-initial-project-view.png">
