@@ -1,6 +1,7 @@
 #### _Welcome to our `wiki`! Feel free to explore._<br/>
 ***
 * [Student progress!](https://docs.google.com/spreadsheets/d/1C0mYlELNawu45hj_OcZrpSuIk6ZC8ZJ-ZXhJ5u0bHRE/edit?usp=sharing)
+* [Team project requirements!|team project requiremens]
 
 ***
 _`Week 1` 2019_
