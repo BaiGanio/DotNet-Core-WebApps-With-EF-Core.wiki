@@ -13,6 +13,7 @@ Back to [[Home|Home]]
   - organize board with tasks
   - gain team knowledge as extending documentation, wiki & etc.
   - overall team knowledge score is taken as sum of all individual scores
+  - each week the scrum master should brief the audience for about an 2-3 mins what's been done and what's planned
 * 4: Project defense presentation
   - each team member should cover 2-3 slides in common presentation file which will be shown over the team project defense
 ***
