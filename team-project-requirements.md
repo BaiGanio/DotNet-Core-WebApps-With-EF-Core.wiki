@@ -16,5 +16,5 @@ Back to [[Home|Home]]
 * 4: Project defense presentation
   - each team member should cover 2-3 slides in common presentation file which will be shown over the team project defense
 ***
-
+## Team score is bonus over individual score. As you gain team score this means your individual score will be increased at the end. And as you already guessed - low team score means low individual score.
 # Have fun ;)
