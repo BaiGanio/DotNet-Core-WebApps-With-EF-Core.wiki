@@ -7,6 +7,7 @@ Back to [[Home|Home]]
   - overall team commits score is taken as sum of all individual scores
 * 2: Over seven (7) pull request
   - each team member should perform minimum of 7 pull-requests with new functionalities developed
+  - each pull request should have other team members as reviewers
   - overall team pull requests score is taken as sum of all individual scores
 * 3: Over twice (2) as scrum master
   - each team member should plan his/her team week work flow
