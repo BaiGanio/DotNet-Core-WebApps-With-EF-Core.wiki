@@ -12,6 +12,18 @@ _`Week 1` 2019_
 * Make it dirty 
   - You might want to create simple web app and push it as `Azure DevOps` project
   - Also why not to get some SQL Server connection string from `AppHarbor` and do some registrations
+***
+_`Week 2` 2019_
+* Deploy your web app to Azure! 
+  - configure `Deployment` options
+  - configure db connection string
+* Team workshop 
+  - showing Team Leader responsibilities
+  - add users to your `Azure DevOps` organization
+  - follow Agile best practises - Scrum in action
+***
+_`Week 3` 2019_
+* ... coming soon....!
 
 **(BG) TEAM:** 
 * [[Deivid Mladenov|https://github.com/deivid7007]]
