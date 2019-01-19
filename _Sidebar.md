@@ -22,11 +22,20 @@
     - _[`itgigs-webapp`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/tree/itgigs-webapp)_
   - _[[pdf books|pdf books]]_
   - _[[sql scripts|sql scripts]]_ 
+  - _[allow less secure apps for Gmail](https://myaccount.google.com/u/0/lesssecureapps?pageId=none)_
+  - _[google.com/blocked](google.com/blocked)_
   - _[`itgigs fire it up in 13 steps`](https://github.com/BaiGanio/PU-DB-Apps-with-EF/wiki/itgigs-fire-it-up-in-13-steps)_
   - _Old editions:_
     - _[2018 topics](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/2018-topics)_
 ***
 #### `Internal resources`
+  - Configure web app and SQL server on Azure
+    - [[Create web app + SQL|create azure web app with sql]]
+    - Get your [[db connection string|azure db connection string]]
+    - Trick [[db firewall|azure db firewall]] restrictions
+    - Configure [[deployments option|azure deploy from github]] & find app url
+    - Speed up deployment time using [[publishing profile|azure publishing profile for vs]] for VS
+
 
 <details>
 <summary>Basic OOP recall</summary>
@@ -111,53 +120,6 @@
 			</li>
         </ul>		
     </ul>
-</details>
-
-***
-<details>
-<summary>Code1st with external db instance (part2)</summary>
-    <ul>
-		<li>[[Create web app + SQL|create azure web app with sql]] on Azure</li>
-        <li>Get your Azure [[db connection string|azure db connection string]]</li>
-        <li>Trick Azure [[db firewall|azure db firewall]] restrictions</li>
-        <li>Configure Azure [[deployments option|azure deploy from github]] & find app url</li>
-        <li>Speed up deployment time using Azure [[publishing profile|azure publishing profile for vs]] for VS</li>
-    </ul>
-</details>
-
-***
-<details>
-<summary>Others</summary>
-    <ul>
-		<li>gmail</li>
-		<ul>
-			<li>
-				<a href="https://myaccount.google.com/u/0/lesssecureapps?pageId=none">
-				allow less secure apps
-				</a>
-			</li>
-			<li>
-				<a href="google.com/blocked">
-				google.com/blocked
-				</a>
-			</li>
-        </ul>
-    </ul>
-</details>
-	
-***
-`others`
-
-<details>
-  <summary>External links</summary>
-  <ul>
-    <li>list 1</li>
-	<ul>
-	  <li>nested link 1</li>
-	  <li>nested link2</li>
-	</ul>
-    <li>link 1</li>
-  </ul>
 </details>
 
 ***
