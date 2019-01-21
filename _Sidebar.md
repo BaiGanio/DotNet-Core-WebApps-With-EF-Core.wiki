@@ -29,6 +29,8 @@
     - _[2018 topics](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/2018-topics)_
 ***
 #### `Internal resources`
+  - Azure DevOps playground
+    - [[Add users|add devops user]] to your organization
   - Configure web app and SQL server on Azure
     - [[Create web app + SQL|create azure web app with sql]]
     - Get your [[db connection string|azure db connection string]]
