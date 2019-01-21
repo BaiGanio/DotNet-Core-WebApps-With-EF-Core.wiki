@@ -2,7 +2,7 @@
 ***
 * [Student progress!](https://docs.google.com/spreadsheets/d/1C0mYlELNawu45hj_OcZrpSuIk6ZC8ZJ-ZXhJ5u0bHRE/edit?usp=sharing)
 * [[Team project requirements!|team project requirements]]
-* [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) browser
+* [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/)
 
 ***
 _`Week 1` 2019_
