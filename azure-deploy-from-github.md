@@ -19,8 +19,8 @@ Back to [[Home|Home]]
 - Wait few minutes 'till your app is deployed
 - You can find your app url like this:
 
-<a href="https://raw.githubusercontent.com/BaiGanio/ITGigs/master/web-app-on-azure/azure-app-url.png">
-    <img src="https://raw.githubusercontent.com/BaiGanio/ITGigs/master/web-app-on-azure/azure-app-url.png" />
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/web-app-on-azure/azure-app-url.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/web-app-on-azure/azure-app-url.png" />
 </a>
 
 ***
