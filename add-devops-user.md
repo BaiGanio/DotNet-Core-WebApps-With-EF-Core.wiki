@@ -5,10 +5,10 @@ Back to [[Home|Home]]
 3) Select `Users`
 4) Find `+ Add new users` & click it
 5) `Add new users` modal shows up
-  a) enters your team member email
-  b) `Access level` should be `Basic`
-  c) select the project you want to add user to
-  d) in our case select `Project Administrators`
+    - a) enters your team member email
+    - b) `Access level` should be `Basic`
+    - c) select the project you want to add user to
+    - d) in our case select `Project Administrators`
 
 _Once system informs you that user invitation link is sent, wait few minutes until it's received._
   - _Added user should log within two (2) hours or link might get expired._
