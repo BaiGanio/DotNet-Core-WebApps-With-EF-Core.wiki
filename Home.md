@@ -16,19 +16,14 @@ _`Week 1` 2019_
   - Also why not to get some SQL Server connection string from `AppHarbor` and do some registrations
 ***
 _`Week 2` 2019_
-* Deploy your web app to Azure! 
+* Deploy your web app to Azure! Try do deploy some of your `GitHub` projects as _'lil warm up_ ;) 
   - configure [[GitHub deployments option|azure deploy from github]] & find your app url
-  - configure db connection string
-* Demo:
-  - showing Team Leader responsibilities
 * Make it dirty: `Team workshop` 
-
   - Add users to your `Azure DevOps` organization
     - Ensure only so called `Project owner` is performing the demo against his personal DevOps organization 
     - Ensure all added team members are logged against `Project owner` personal DevOps organization 
     - !!! All besides `Project owner` might need to use some other web browser as a workbench.
     - !!! Ensure added user is logged within two (2) hours or invitation link might get expired. Open invitation link on some workbench browser.
-  - follow Agile best practises - Scrum in action
 ***
 _`Week 3` 2019_
 * ... coming soon....!
