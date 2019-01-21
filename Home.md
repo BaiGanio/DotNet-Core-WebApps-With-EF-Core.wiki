@@ -24,7 +24,7 @@ _`Week 2` 2019_
     - Ensure all added team members are logged against `Project owner` personal DevOps organization 
     - !!! All besides `Project owner` might need to use some other web browser as a workbench.
     - !!! Ensure added user is logged within two (2) hours or invitation link might get expired. Open invitation link on some workbench browser.
-    - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/add-devops-user)
+  - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/add-devops-user)
 ***
 _`Week 3` 2019_
 * ... coming soon....!
