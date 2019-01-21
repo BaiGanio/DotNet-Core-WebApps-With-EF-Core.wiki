@@ -10,7 +10,9 @@ Back to [[Home|Home]]
   c) select the project you want to add user to
   d) in our case select `Project Administrators`
 
-_Once system informs you that user invitation link is sent, wait few minutes until it's received. Added user should log within two (2) hours or link might get expired._
+_Once system informs you that user invitation link is sent, wait few minutes until it's received._
+  - _Added user should log within two (2) hours or link might get expired._
+  - _Added user can use his/her email to authenticate against AAD._
 
 <a href="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/add-users-in-devops-organization.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/pu-db-apps-with-ef/master/useful-things/azure-devops/add-users-in-devops-organization.png" />
