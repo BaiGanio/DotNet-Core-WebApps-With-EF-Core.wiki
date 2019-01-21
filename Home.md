@@ -23,9 +23,11 @@ _`Week 2` 2019_
   - showing Team Leader responsibilities
 * Make it dirty: `Team workshop` 
 
-  - add users to your `Azure DevOps` organization
-    - Make sure all have another web browser
-    - 
+  - Add users to your `Azure DevOps` organization
+    - Ensure only so called `Project owner` is performing the demo against his personal DevOps organization 
+    - Ensure all added team members are logged against `Project owner` personal DevOps organization 
+    - !!! All besides `Project owner` might need to use some other web browser as a workbench.
+    - !!! Ensure added user is logged within two (2) hours or invitation link might get expired. Open invitation link on some workbench browser.
   - follow Agile best practises - Scrum in action
 ***
 _`Week 3` 2019_
