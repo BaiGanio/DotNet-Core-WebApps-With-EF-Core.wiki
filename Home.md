@@ -15,7 +15,7 @@ _`Week 1` 2019_
 ***
 _`Week 2` 2019_
 * Deploy your web app to Azure! 
-  - configure `Deployment` options
+  - Configure [[GitHub deployments option|azure deploy from github]] & find your app url
   - configure db connection string
 * Team workshop 
   - showing Team Leader responsibilities
