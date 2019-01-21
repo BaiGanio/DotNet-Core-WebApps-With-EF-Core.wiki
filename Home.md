@@ -2,6 +2,7 @@
 ***
 * [Student progress!](https://docs.google.com/spreadsheets/d/1C0mYlELNawu45hj_OcZrpSuIk6ZC8ZJ-ZXhJ5u0bHRE/edit?usp=sharing)
 * [[Team project requirements!|team project requirements]]
+* [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) browser
 
 ***
 _`Week 1` 2019_
@@ -20,6 +21,8 @@ _`Week 2` 2019_
 * Team workshop 
   - showing Team Leader responsibilities
   - add users to your `Azure DevOps` organization
+    - Make sure all have another web browser
+    - 
   - follow Agile best practises - Scrum in action
 ***
 _`Week 3` 2019_
