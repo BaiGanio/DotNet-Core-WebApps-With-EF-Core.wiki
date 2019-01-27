@@ -2,7 +2,7 @@
 ***
 * [Student progress!](https://docs.google.com/spreadsheets/d/1C0mYlELNawu45hj_OcZrpSuIk6ZC8ZJ-ZXhJ5u0bHRE/edit?usp=sharing)
 * [[Team project requirements!|team project requirements]]
-
+* [[Setup development environments!|setup development environments]]
 _It's a good idea if for the time of the course each have working as a workbench web browser. This will prevent you from messing your personal account on your default browser with ones which you'll have to use against your team work project. It's up to you which will be your preferable browser. We offer you with [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) which is free and is quite powerful browser to use ;)_
 
 ***
