@@ -12,8 +12,6 @@ Back to [[Home|Home]]
 
 ***
 
-_This is it. Wait a while until your code is deployed and project will be opened in your default browser._
-
 ## Using publishing profile in VS.
 * Step 1: Right click on your web project & then search for `Publish..`
 * Step 2: Search for `Create new profile`
@@ -30,3 +28,5 @@ _This is it. Wait a while until your code is deployed and project will be opened
 </a>
 
 ***
+
+_This is it. Wait a while until your code is deployed and project will be opened in your default browser._
