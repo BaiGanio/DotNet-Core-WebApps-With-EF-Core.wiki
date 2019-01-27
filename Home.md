@@ -29,7 +29,8 @@ _`Week 2` 2019_
   - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/add-devops-user)
 ***
 _`Week 3` 2019_
-* ... coming soon....!
+* Speed up deployment time using publishing profile for Visual Studio 
+  - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/add-devops-user)
 
 **(BG) TEAM:** 
 * [[Deivid Mladenov|https://github.com/deivid7007]]
