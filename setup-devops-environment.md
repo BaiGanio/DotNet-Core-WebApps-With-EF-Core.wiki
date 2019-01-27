@@ -39,8 +39,8 @@ Back to [[Home|Home]]
   - _sure we still don't have any organizations_
   - _sure we'll create one -> click on `Create new organization`_
 
-<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/devops-initial-profile-page">
-    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/devops-initial-profile-page" />
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/devops-initial-profile-page.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/devops-initial-profile-page.png" />
 </a>
 
 ***
@@ -48,22 +48,22 @@ Back to [[Home|Home]]
   - _choose wisely - organization names are unique_
   - _sure we'll need to give name to our first project. Organization doesn't comes without any project. :)_
 
-<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/create-organization-plus-project">
-    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/create-organization-plus-project" />
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/create-organization-plus-project.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/create-organization-plus-project.png" />
 </a>
 
 ***
 * Step 6: If all goes well you'll be redirected directly to your first project `Overview` page
 
-<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/initial-project-page">
-    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/initial-project-page" />
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/initial-project-page.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/initial-project-page.png" />
 </a>
 
 ***
 * Step 7: Go back to your DevOps profile page and refresh the browser
   - _Now you'll be able to see your organization_
-<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/profile-homepage-update">
-    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/profile-homepage-update" />
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/profile-homepage-update.png">
+    <img src="https://raw.githubusercontent.com/BaiGanio/PU-DB-Apps-with-EF/master/useful-things/create-devops-organization/profile-homepage-update.png" />
 </a>
 
 ***
