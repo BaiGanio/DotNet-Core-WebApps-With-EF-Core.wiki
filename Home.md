@@ -30,7 +30,7 @@ _`Week 2` 2019_
 ***
 _`Week 3` 2019_
 * Speed up deployment time using publishing profile for Visual Studio 
-  - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/add-devops-user)
+  - how to from -> [here!](azure publishing profile for vs)
 
 **(BG) TEAM:** 
 * [[Deivid Mladenov|https://github.com/deivid7007]]
