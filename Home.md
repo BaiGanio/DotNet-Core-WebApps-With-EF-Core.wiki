@@ -31,6 +31,11 @@ _`Week 2` 2019_
 _`Week 3` 2019_
 * Speed up deployment time using publishing profile for Visual Studio 
   - how to from -> [[here!|azure publishing profile for vs]]
+***
+_`Week 4` 2019_
+* Teams first `shows up` 
+  - each team should show their project backlog items and describe what they will/should do
+  - each team should describe their project sprint plans
 
 **(BG) TEAM:** 
 * [[Deivid Mladenov|https://github.com/deivid7007]]
