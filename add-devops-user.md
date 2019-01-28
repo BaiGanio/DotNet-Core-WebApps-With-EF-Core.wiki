@@ -1,4 +1,4 @@
-Back to [[Home|Home]]
+## _Back to [[Home|Home]]_
 ***
 1) Select your preferable organization 
 2) Look for `Organization settings` bar
