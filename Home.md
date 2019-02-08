@@ -46,6 +46,7 @@ _`Week 5` 2019_
 * Create my service:
  
   - [https://docs.microsoft.com/en-us/azure/sendgrid-dotnet-how-to-send-email](https://docs.microsoft.com/en-us/azure/sendgrid-dotnet-how-to-send-email)
+  - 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
 
 **(BG) TEAM:** 
 * [[Deivid Mladenov|https://github.com/deivid7007]]
