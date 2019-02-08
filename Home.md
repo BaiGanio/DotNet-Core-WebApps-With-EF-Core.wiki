@@ -41,6 +41,11 @@ _`Week 4` 2019_
 * Teams first `shows up` 
   - each team should show their project backlog items and describe what they will/should do
   - each team should describe their project sprint plans
+***
+_`Week 5` 2019_
+* Create my service:
+ 
+  - [https://docs.microsoft.com/en-us/azure/sendgrid-dotnet-how-to-send-email](https://docs.microsoft.com/en-us/azure/sendgrid-dotnet-how-to-send-email)
 
 **(BG) TEAM:** 
 * [[Deivid Mladenov|https://github.com/deivid7007]]
