@@ -47,6 +47,32 @@ _`Week 5` 2019_
  
   - [https://docs.microsoft.com/en-us/azure/sendgrid-dotnet-how-to-send-email](https://docs.microsoft.com/en-us/azure/sendgrid-dotnet-how-to-send-email)
   - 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
+***
+_`Week 6` 2019_
+* Create my service:
+ 
+  - N/A
+***
+_`Week 7` 2019_
+* Back to basics on OOP and working with Entity Framework:
+ 
+  - Simple `Chorap4e` console application
+    - Initialize Socks collection
+    - Initialize Users collection
+    - Add collections to database
+    - List collection from database
+  - Code could be found -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/tree/master/Week%207/Chorap4e.ConsoleClient)
+***
+_`Week 8` 2019_
+* One step further to job interview - show some Design Pattern and Clean Architecture skills:
+ 
+  - `Chorap4e` workshop requirements:
+    - Users should be CRUD-able
+    - Socks should be CRUD-able
+    - User password should be hashed
+    - Listing socks collection should be visible only for logged users
+***
+
 
 **(BG) TEAM:** 
 * [[Deivid Mladenov|https://github.com/deivid7007]]
