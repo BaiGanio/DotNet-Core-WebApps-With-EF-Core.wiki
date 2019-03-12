@@ -2,6 +2,12 @@ Back to [[Home|Home]]
 ***
 
 ## You might think you are a good programmer? Cover this then!
+
+- Create webb app with .NET Core 2+ hosted on Azure Services
+- For team management should be used Azure DevOps
+- For data storage - free SQL Server provider granted by AppHarbor
+- Each team have the chance to choose their project topic and functionalities
+
 * 1: Over sixty (60) commits
   - each team member should have commit minimum of 60 commits during development
   - overall team commits score is taken as sum of all individual scores
