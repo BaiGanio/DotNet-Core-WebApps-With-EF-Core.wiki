@@ -3,6 +3,7 @@ _Feel free to explore._
 
 ***
 * ["DB apps with EF Core" - course enrollments 2019](https://docs.google.com/spreadsheets/d/1cy8rIeZIzWePQZfI1aaZZjFO7mFFn6UbCCw--_9v2PA/edit?usp=sharing)
+* [Head first design patterns](https://github.com/BaiGanio/PU-Design-Patterns-Part1/blob/dp-common/Head_First_Design_Patterns_Elisabeth_Freeman_Eric_Freeman(www.ebook-dl.com).pdf)
 
 _It's a good idea for the time of the to have a workbench web browser. This will prevent you from messing your personal account on your default browser with ones which you'll have to use against your team work project. It's up to you which will be your preferable browser. We offer you with [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) which is free and is quite powerful browser to use ;)_
 
