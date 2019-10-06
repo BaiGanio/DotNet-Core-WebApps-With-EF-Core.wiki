@@ -7,13 +7,15 @@ _Feel free to explore._
 * _`Identity Server 4`_ DevOps project files from [here!](https://dev.azure.com/teamkepler/IdentityServer4)
   - _feel free to use this project code & files in your own project development_
 
-_It's a good idea if for the time of the course each have working as a workbench web browser. This will prevent you from messing your personal account on your default browser with ones which you'll have to use against your team work project. It's up to you which will be your preferable browser. We offer you with [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) which is free and is quite powerful browser to use ;)_
-
-* [[Setup Azure DevOps environment!|setup devops environment]]
-  - _[[add users to your organization|add devops user]]_
+_It's a good idea for the time of the to have a workbench web browser. This will prevent you from messing your personal account on your default browser with ones which you'll have to use against your team work project. It's up to you which will be your preferable browser. We offer you with [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) which is free and is quite powerful browser to use ;)_
 
 ***
 _`Week 1` 2019_
+* [Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)
+* [[Setup Azure DevOps environment!|setup devops environment]]
+  - _[[add users to your organization|add devops user]]_
+***
+_`Week 2` 2019_
 * Use `AppHarbor` for getting free SQL Server provider! 
   - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/appharbor-app-with-sql-provider)
 * Do some workshop - create initial `Azure DevOps` project
@@ -22,7 +24,7 @@ _`Week 1` 2019_
   - You might want to create simple web app and push it as `Azure DevOps` project
   - Also why not to get some SQL Server connection string from `AppHarbor` and do some registrations
 ***
-_`Week 2` 2019_
+_`Week 3` 2019_
 * Deploy your web app to Azure! Try do deploy some of your `GitHub` projects as _'lil warm up_ ;) 
   - configure [[GitHub deployments option|azure deploy from github]] & find your app url
 * Make it dirty: `Team workshop` 
@@ -33,11 +35,11 @@ _`Week 2` 2019_
     - !!! Ensure added user is logged within two (2) hours or invitation link might get expired. Open invitation link on some workbench browser.
   - how to from -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/wiki/add-devops-user)
 ***
-_`Week 3` 2019_
+_`Week 4` 2019_
 * Speed up deployment time using publishing profile for Visual Studio 
   - how to from -> [[here!|azure publishing profile for vs]]
 ***
-_`Week 4` 2019_
+_`Week 5` 2019_
 * Teams first `shows up` 
   - each team should show their project backlog items and describe what they will/should do
   - each team should describe their project sprint plans
