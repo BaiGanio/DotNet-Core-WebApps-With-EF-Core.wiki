@@ -2,10 +2,7 @@
 _Feel free to explore._
 
 ***
-* [Student progress!](https://docs.google.com/spreadsheets/d/1C0mYlELNawu45hj_OcZrpSuIk6ZC8ZJ-ZXhJ5u0bHRE/edit?usp=sharing)
-* [[Team project requirements!|team project requirements]]
-* _`Identity Server 4`_ DevOps project files from [here!](https://dev.azure.com/teamkepler/IdentityServer4)
-  - _feel free to use this project code & files in your own project development_
+* ["DB apps with EF Core" - course enrollments 2019](https://docs.google.com/spreadsheets/d/1cy8rIeZIzWePQZfI1aaZZjFO7mFFn6UbCCw--_9v2PA/edit?usp=sharing)
 
 _It's a good idea for the time of the to have a workbench web browser. This will prevent you from messing your personal account on your default browser with ones which you'll have to use against your team work project. It's up to you which will be your preferable browser. We offer you with [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) which is free and is quite powerful browser to use ;)_
 
