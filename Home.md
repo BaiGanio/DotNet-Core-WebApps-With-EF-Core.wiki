@@ -1,4 +1,4 @@
-## _Welcome to our PU-DotNet-Core-Web-Apps-With-EntityFramework-Core wiki!_ ;)
+## _Welcome to our PU-DotNet-Core-Web-Apps-With-EF-Core wiki!_ ;)
 _Feel free to explore._
 
 ***
