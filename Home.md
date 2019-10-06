@@ -11,7 +11,7 @@ _`Week 1` 2019_
 * [Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)
 
 * [Head first design patterns](https://github.com/BaiGanio/PU-Design-Patterns-Part1/blob/dp-common/Head_First_Design_Patterns_Elisabeth_Freeman_Eric_Freeman(www.ebook-dl.com).pdf)
-  - solution - [here!]()
+  - solution - [here!](https://github.com/BaiGanio/PU-Design-Patterns-Part1/tree/dp-common/DP%20Workshops/SimUDuck)
 ***
 _`Week 2` 2019_
 * Use `AppHarbor` for getting free SQL Server provider! 
