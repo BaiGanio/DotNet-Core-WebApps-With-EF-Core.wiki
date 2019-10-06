@@ -19,7 +19,7 @@ Back to [[Home|Home]]
 * Include requirements, simple data, futures and etc.
 * Export your mind map.
 
-<a href="https://raw.githubusercontent.com/BaiGanio/Useful-Things/master/Mind%20Maps/DB%20Apps%20MindMap%20v1.png">
+<a href="https://raw.githubusercontent.com/BaiGanio/PU-Design-Patterns-Part1/dp-common/Useful%20Things/DB%20Apps%20MindMap%20v1.png">
     <img src="https://raw.githubusercontent.com/BaiGanio/PU-Design-Patterns-Part1/dp-common/Useful%20Things/DB%20Apps%20MindMap%20v1.png" />
 </a>
 
