@@ -1,5 +1,5 @@
 ## _Welcome to our PU-DotNet-Core-Web-Apps-With-EF-Core wiki!_
-_Feel free to explore. ;)_
+_Feel free to explore ;)_
 
 ***
 * ["DB apps with EF Core" - course enrollments 2019](https://docs.google.com/spreadsheets/d/1cy8rIeZIzWePQZfI1aaZZjFO7mFFn6UbCCw--_9v2PA/edit?usp=sharing)
