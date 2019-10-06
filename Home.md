@@ -9,8 +9,6 @@ _It's a good idea for the time of the to have a workbench web browser. This will
 ***
 _`Week 1` 2019_
 * [Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)
-* [[Setup Azure DevOps environment!|setup devops environment]]
-  - _[[add users to your organization|add devops user]]_
 ***
 _`Week 2` 2019_
 * Use `AppHarbor` for getting free SQL Server provider! 
