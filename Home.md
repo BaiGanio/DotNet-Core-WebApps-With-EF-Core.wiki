@@ -12,7 +12,7 @@ _`Week 1` 2019_
 * [Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)
 
 * Basic OOP recall workshop
-  - Try to cover _**Chapter 1. Welcome to Design Patterns**_ form the book [**Head First Design Patterns**](https://github.com/BaiGanio/PU-Design-Patterns-Part1/blob/dp-common/Head_First_Design_Patterns_Elisabeth_Freeman_Eric_Freeman(www.ebook-dl.com).pdf)
+  - cover _**Chapter 1. Welcome to Design Patterns**_ form the book [**Head First Design Patterns**](https://github.com/BaiGanio/PU-Design-Patterns-Part1/blob/dp-common/Head_First_Design_Patterns_Elisabeth_Freeman_Eric_Freeman(www.ebook-dl.com).pdf)
   - solution from -> [here!](https://github.com/BaiGanio/PU-Design-Patterns-Part1/tree/dp-common/DP%20Workshops/SimUDuck)
 ***
 _`Week 2` 2019_
