@@ -10,11 +10,12 @@ _It's a good idea for the time of the to have a workbench web browser. This will
 _`Week 1` 2019_
 * In class resources from -> [here!](https://github.com/BaiGanio/PU-DotNet-Core-Web-Apps-With-EntityFramework-Core/wiki/week-1-in-class)
 * [Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)
-* Kingdom Workshop implementation -> [here!](https://github.com/cvetina97/Week1Demo)
+
 
 * Basic OOP recall workshop
   - cover _**Chapter 1. Welcome to Design Patterns**_ form the book [**Head First Design Patterns**](https://github.com/BaiGanio/PU-Design-Patterns-Part1/blob/dp-common/Head_First_Design_Patterns_Elisabeth_Freeman_Eric_Freeman(www.ebook-dl.com).pdf)
   - solution from -> [here!](https://github.com/BaiGanio/PU-Design-Patterns-Part1/tree/dp-common/DP%20Workshops/SimUDuck)
+  - Kingdom Workshop implementation -> [here!](https://github.com/cvetina97/Week1Demo)
 ***
 _`Week 2` 2019_
 * Use `AppHarbor` for getting free SQL Server provider! 
