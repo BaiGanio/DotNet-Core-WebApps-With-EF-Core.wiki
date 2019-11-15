@@ -62,6 +62,7 @@ Workshop: https://docs.google.com/presentation/d/1_YJ7gW2Nblg24M1T_dmxEhRu0rbGS8
 _`Week 7` 2019_
 * Back to basics on OOP and working with Entity Framework:
  
+   [WeatherFinderRepo!](https://github.com/cvetina97/weather-finder-fake)
   - Simple `Chorap4e` console application
     - Initialize Socks collection
     - Initialize Users collection
