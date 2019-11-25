@@ -71,7 +71,9 @@ _`Week 7` 2019_
   - Code could be found -> [here!](https://github.com/BaiGanio/pu-db-apps-with-ef/tree/master/Week%207/Chorap4e.ConsoleClient)
 ***
 _`Week 8` 2019_
+
 [WeatherFinderRepo!](https://github.com/BaiGanio/DotNet-Core-WebApps-With-EF-Core) - reworked and optimized
+
 * One step further to job interview - show some Design Pattern and Clean Architecture skills:
  
   - `Chorap4e` workshop requirements:
