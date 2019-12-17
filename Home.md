@@ -2,6 +2,7 @@
 _Feel free to explore ;)_
 
 ***
+* [N/A](https://docs.google.com/spreadsheets/d/1ChamkD93YOva02ZXJjYZWB4cxsI6AwEHwat8APyLayg/edit#gid=0)
 * ["DB apps with EF Core" - course enrollments 2019](https://docs.google.com/spreadsheets/d/1cy8rIeZIzWePQZfI1aaZZjFO7mFFn6UbCCw--_9v2PA/edit?usp=sharing)
 
 _It's a good idea for the time of the to have a workbench web browser. This will prevent you from messing your personal account on your default browser with ones which you'll have to use against your team work project. It's up to you which will be your preferable browser. We offer you with [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) which is free and is quite powerful browser to use ;)_
